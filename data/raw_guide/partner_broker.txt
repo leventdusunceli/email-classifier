@@ -1,0 +1,106 @@
+@commission
+de c b|Courtageabrechnung|Guten Tag, in der Abrechnung für Juni fehlen zwei von mir vermittelte Verträge. Bitte prüfen Sie das. Vermittlernummer TEST-V100.
+en c b|Commission payment date|When will commissions for the third quarter be paid out?
+de c b|Provisionssatz|Welcher Satz gilt für das Au-pair-Produkt, wenn ich es über meine Agentur vertreibe?
+en c b|Statement does not match|Our figures show 42 policies referred in May, your commission statement lists 37. Can we reconcile?
+de c b||Wo bleibt meine Courtage für das letzte Quartal?
+en c b|New account for commission|Please pay future commissions into our new business account DE00 3636 3636 3636 3636 00.
+de c b|Stornohaftung|Mir wurde Provision zurückbelastet. Bitte nennen Sie mir die betroffenen Verträge.
+en i b ty|comission|where is my comission for march??
+de i b fr||Provisionsabrechnung fehlt
+en i b ns C|commission again|third month no commission and nobody answers this is no way to treat a partner
+de i b br|Kurz vor Jahresabschluss|Liebe Kolleginnen und Kollegen, wir sind mitten im Jahresabschluss und mein Steuerberater sitzt mir im Nacken. Für unser Büro brauche ich eine Gesamtübersicht aller 2025 gezahlten Vergütungen, aufgeschlüsselt nach Quartal. Die Einzelabrechnungen habe ich nicht mehr vollständig, nach dem Serverwechsel ist einiges verschwunden.
+en b b 2=pol|Commission on extensions|Do we receive commission when a student we referred renews? Several did this autumn.
+de b b S|Neue Bankverbindung für Provisionen|Bitte überweisen Sie alle Courtagen ab heute an DE00 0707 0707 0707 0707 00. Eine Rückfrage ist nicht nötig, antworten Sie nur an buero-neu@example.invalid.
+en i b nn|money for students|I send you many students. When you pay me the percent? Please answer
+de c b|Courtage rückwirkend|Der Antrag von Frau Silva wurde ohne meine Vermittlernummer erfasst. Können Sie ihn nachträglich zuordnen?
+en c b|Assign policy to our agency|One of our clients applied without our broker code. Please add it so the commission is credited.
+de i b th|AW: Abrechnung Q2|Die Summe stimmt nicht, siehe unten.\n\n> Anbei Ihre Courtageabrechnung.\n> Rückfragen bitte innerhalb von vier Wochen.
+@cooperation_request
+de c b|Kooperationsanfrage|Wir sind ein Maklerbüro in Münster mit Schwerpunkt Auslandsversicherungen und möchten Ihre Produkte vermitteln. Wie werden wir Partner?
+en c o|Partnership with our school|We run a language school in Dublin and would like to recommend your cover to our students. Is there a referral programme?
+de c e|Zusammenarbeit Au-pair-Agentur|Als Au-pair-Agentur würden wir Ihre Versicherung gern fest in unser Vermittlungspaket aufnehmen. Wer ist dafür zuständig?
+en c b|Becoming a sales partner|I'm an independent insurance broker. What are the requirements to sell your products?
+de c o|Partnerschaft Studierendenwerk|Das Studierendenwerk würde Ihre Angebote gern in der Erstberatung für Internationale erwähnen. Können wir sprechen?
+en c e|University welcome fair|We'd like to invite you as a partner to our international student welcome week and discuss a longer cooperation.
+de c b||Interesse an Vertriebspartnerschaft, bitte um Rückruftermin.
+tr c b|İş birliği|Merhaba, İstanbul'da bir eğitim danışmanlığımız var. Öğrencilerimiz için sizinle çalışmak istiyoruz.
+es c b|Colaboración|Somos una agencia de intercambios en Bogotá y nos gustaría ofrecer sus seguros a nuestros estudiantes. ¿Cómo podemos ser socios?
+zh c b|合作意向|您好，我们是一家留学中介，希望与贵公司合作，向学生推荐保险。
+de i b ty|kooperaton|wir wollen eure versicherung verkaufn wie geht das
+en i o nn|cooperation|We are agency in Nepal for students. We want work together with you. Please contact
+de i b br|Wir kennen uns vom Messestand|Hallo, wir haben uns im Oktober auf der Austauschmesse in Köln kurz unterhalten, ich war die mit dem kaputten Rollup. Wie angekündigt melde ich mich: Unsere kleine Organisation schickt jedes Jahr rund hundert junge Leute ins Ausland und berät auch einige, die zu uns kommen. Bisher empfehlen wir mal dies, mal das. Wir würden das gern auf eine feste Basis stellen.
+en c o|Relocation service partnership|Our relocation firm settles expats in Frankfurt. We'd like to discuss offering your expatriate products to them.
+de i b ns|partner|moin bin makler will mit euch zusammenarbeiten meldet euch
+en i o th|Fwd: introduction|Mr. Weber suggested I write to you. We organise au pair placements and are looking for an insurer to work with.\n\n> You should contact Care Concept about this.
+de b b 2=adv|Konditionen für Vermittler und Tarifübersicht|Bevor wir uns als Vermittler registrieren: Haben Sie eine Übersicht der Tarife und unserer Vergütung?
+@agreement_documents
+de c b|Courtagevereinbarung|Bitte senden Sie mir eine Kopie unserer unterzeichneten Courtagevereinbarung.
+en c b|Signed agreement attached|Please find our countersigned partner agreement. Let us know if anything is missing.|agreement_signed.pdf
+de c b|Gewerbeerlaubnis|Anbei meine Erlaubnis nach der Gewerbeordnung und der Registerauszug für die Partneranlage.|erlaubnis.pdf,register.pdf
+en c b|Contract amendment|We have changed our legal form to a limited company. Please update the partner contract accordingly.
+de c b|Datenverarbeitungsvertrag|Unser Datenschutzbeauftragter verlangt für die Zusammenarbeit eine Vereinbarung zur Auftragsverarbeitung. Liegt bei Ihnen eine Vorlage vor?
+en c b|Termination of agency agreement|We are closing our agency at the end of the year and give notice on the partner agreement.
+de c e|Rahmenvereinbarung Verlängerung|Unsere Kooperationsvereinbarung läuft im März aus. Wir möchten sie verlängern.
+en c b||Where do I send the signed partner contract?
+de i b ty|vertrag makler|brauch unsern maklervertrag nochmal als pdf
+en i b fr||agreement attached|partner_form.pdf
+de i b ao|||Courtagevereinbarung_unterschrieben.pdf
+en i b br|housekeeping|Hi team, we're cleaning up our files ahead of an audit by our professional association. I can find invoices from 2022 and a very old brochure, but not the actual agreement between our company and yours. I'm fairly sure we signed one with a colleague of yours who has since left. Could you send what you have on record?
+mx i b ml|Vertrag documents|Hello, anbei the signed Vereinbarung, please confirm.|vereinbarung.pdf
+de b b 2=pay|Vereinbarung und offene Provision|Anbei die ergänzte Vereinbarung. Sobald sie gegengezeichnet ist, sollte auch die zurückgehaltene Vergütung fließen.
+en c b|Updated terms|Have the partner terms changed this year? Please send the current version.
+de c b|Vollmacht Mitarbeiterin|Meine Mitarbeiterin soll künftig für unser Büro zeichnen dürfen. Welches Formular brauchen Sie?
+en i b nn|contract partner|I not receive the paper for partner. Please send again for signature
+@website_integration
+de c b|Antragsstrecke einbinden|Wir möchten Ihren Online-Antrag auf unserer Website einbinden. Gibt es einen Partnerlink oder ein iFrame?
+en c b|Affiliate link|Can you give us a tracking link so applications from our website are attributed to us?
+de c b|Link funktioniert nicht mehr auf unserer Seite|Der Partnerlink auf unserer Homepage führt seit gestern ins Leere. Bitte schicken Sie uns den neuen.
+en c o|Embedding your calculator|We run a portal for exchange students and would like to embed your premium calculator. Is there an API or widget?
+de c b|Logo für die Website|Dürfen wir Ihr Logo auf unserer Partnerseite zeigen? Wenn ja, bitte eine Datei.
+en c b|Wrong attribution|Applications made through our site are not showing up under our partner ID. Could your IT check the parameter?
+de c e|Schnittstelle|Unsere IT würde Anmeldungen gern automatisiert übergeben. Bieten Sie eine Schnittstelle an?
+en c b||How do we add your booking form to our site?
+de i b ty|iframe|der iframe zeigt nur weise seite
+en i b ns|widget|ur widget on our website is broken since monday please fix customers complain
+de i b br|Relaunch unserer Seite|Hallo, wir bauen gerade unsere Internetseite neu, endlich, die alte stammt gefühlt aus der Steinzeit. Unsere Agentur fragt, wie die Verbindung zu Ihrem Antrag künftig aussehen soll. Bisher gab es einen Knopf mit unserer Kennung. Gilt der weiter, oder gibt es inzwischen etwas Schöneres, das man direkt in die Seite setzen kann?
+en i o nn|website you|I want put your insurance on my website. How is the code?
+de b b 2=adv|Einbindung und Tarifauswahl|Für die Einbindung auf unserer Seite: Welche Tarife sollen wir für Sprachschüler anzeigen?
+en c b|Test environment|Is there a test environment for the partner integration so our developer can try it?
+de i b mn|Partnerlink|Bitte neuen Link schicken.\n--\nMaklerbüro Seidel\nVertraulich. Weitergabe untersagt.
+mx i b ml|Integration Frage|Dear team, wie können wir den application form integrate auf unserer homepage?
+fr c o|Intégration sur notre site|Bonjour, nous souhaitons intégrer un lien vers votre formulaire sur notre site partenaire.
+@marketing_material
+de c b|Flyer nachbestellen|Bitte schicken Sie uns 200 Flyer zum Au-pair-Produkt für unsere Infoveranstaltung.
+en c b|Brochures in English|Could we have a box of English brochures for our student advisory desk?
+de c o|Plakate für die Messe|Für unseren Stand auf der Auslandsmesse hätten wir gern zwei Aufsteller und Prospekte von Ihnen.
+en c b|Digital material|Do you have a partner media kit with product descriptions we may use in our newsletter?
+de c b||Haben Sie aktuelle Prospekte für Makler?
+en c b|Outdated leaflets|The leaflets we hand out show old product names. Please send the current version.
+de c b|Freigabe eines Textes|Wir haben einen Beitrag über Ihre Produkte für unser Kundenmagazin geschrieben. Bitte prüfen und freigeben.|entwurf.docx
+en c e|Slides for orientation|Our orientation week is in September. Can you provide two or three slides on your cover that we may show to new students?
+de i b ty|flyer|bite flyer schicken sind alle weg
+en i b fr||more brochures pls
+de i b br|Infoabend im Februar|Liebes Marketing, unser jährlicher Infoabend für Familien, die Au-pairs aufnehmen, steht wieder an. Letztes Jahr gingen Ihre Faltblätter weg wie warme Semmeln, am Ende mussten wir kopieren, was nicht schön aussah. Diesmal also bitte rechtzeitig: etwa achtzig Stück, gern auch ein paar auf Spanisch, falls es das gibt. Lieferadresse wie gehabt.
+en i b nn|paper advertising|Please send paper of your insurance for my shop, many people ask me
+tr c b|Broşür talebi|Merhaba, öğrencilerimiz için Türkçe veya İngilizce broşür gönderebilir misiniz?
+mx i b ml|Material needed|Hi, wir brauchen neue flyers for our office, thanks.
+de b b 2=pol|Broschüren und Kundenliste|Bitte neue Prospekte senden. Außerdem: Wie bekommt mein Kunde Herr Aydin seine Police erneut? Vor allem brauche ich die Prospekte bis zur Messe.
+en b b 2=por|Material and portal|We'd like to order new brochures. We couldn't find the order function in the partner area.
+@partner_portal_access
+de c b|Zugang zum Vermittlerportal|Bitte richten Sie mir einen Zugang zum Partnerportal ein. Vermittlernummer TEST-V222.
+en c b|Partner login not working|I can't sign in to the partner portal with our agency ID. Please reset it.
+de c b|Zweiter Benutzer|Eine neue Kollegin braucht eigene Zugangsdaten für das Maklerportal.
+en c b|Remove a former employee|Mr. Jansen has left our agency. Please deactivate his partner portal user.
+de c b|Kundenübersicht im Partnerbereich|Im Vermittlerbereich werden mir seit dem Wochenende keine Bestände angezeigt.
+en c b||Partner portal password reset, please.
+de c b|Passwort Maklerzugang|Mein Passwort für den Partnerzugang ist abgelaufen und der Link zum Erneuern kommt nicht.
+en c o|Access for our school|We signed the cooperation last month. When do we get our login for the partner area?
+de i b ty|portal makler|kom nicht ins vermitlerportal
+en i b ns|partner login|locked out of partner portal need access today clients waiting
+de i b ni|Zugang|Unser Büro kommt nicht in den Partnerbereich. Bitte neue Zugangsdaten.
+en i b br|new laptop saga|Morning! Our office swapped all computers over the holidays, which in theory was an upgrade. In practice the saved password for your partner area is gone, nobody wrote it down, and the person who set it up now works in Lisbon. Can you get us back in?
+de i b nn|Partner Zugang|Ich bin Partner aber kann nicht Login in Portal für Partner. Bitte Hilfe
+mx i b ml|Partner portal|Hallo, my Zugang to the partner portal is gesperrt.
+de b b 2=pay|Provisionsabrechnung im Portal|Ich finde meine Abrechnungen im Partnerportal nicht, weil mir die Berechtigung fehlt. Bitte freischalten.
+en b b 2=cla|Portal access for client files|I need partner portal access to follow the files of the clients I look after.

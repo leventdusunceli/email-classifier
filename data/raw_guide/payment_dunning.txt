@@ -1,0 +1,106 @@
+@payment_method
+de c c|Zahlung per Karte?|Hallo, kann ich meinen Beitrag auch mit Kreditkarte statt per Lastschrift bezahlen?
+en c c|How can I pay?|I don't have a German bank account yet. What other ways are there to pay the premium?
+de c c|Überweisung aus dem Ausland|Ich möchte aus Argentinien überweisen. Welche Angaben brauche ich dafür?
+en c c|PayPal|Do you accept PayPal for the monthly amount?
+de c r|Zahlen für den Sohn|Ich möchte die Prämie meines Sohnes von meinem Konto bezahlen, er selbst überweist nichts. Geht das einmalig für das ganze Jahr?
+en c c|Pay yearly|I'd rather settle the whole year in one go than see a debit every month. How do I arrange that, and what reference do I put on the transfer?
+de c c||Geht auch Barzahlung irgendwo?
+en c c|Wise transfer|Can I pay from a Wise account? It gives me a Belgian IBAN and I'm not sure your system will take it.
+de c e|Rechnung statt Einzug|Unsere Buchhaltung zahlt grundsätzlich auf Rechnung und erteilt keine Einzugsermächtigungen. Bitte stellen Sie entsprechend um.
+fr c c|Moyens de paiement|Bonjour, comment puis-je payer la prime sans compte bancaire allemand ?
+zh c c|付款方式|您好，请问可以用支付宝或者信用卡缴纳保费吗？
+en i c nn|pay money|Hello how I pay insurance? My card from Egypt not working in your page
+en i c br|first month here|Hi! Arrived in Bremen two weeks ago, the city is lovely, the weather less so. I still don't have a bank account because the appointment is only next month and everything here seems to need an appointment. Meanwhile your first premium is presumably due soon. Is there a way to get it to you without a SEPA debit? I have a card from home and some cash.
+mx i c ml|Payment Frage|Hello, kann ich per credit card zahlen? My German account is not open yet.
+de b c 2=pol|Von Lastschrift auf Überweisung|Ich möchte die Zahlweise ändern und künftig selbst überweisen. Bitte nehmen Sie das Mandat heraus.
+en b c 2=adv|Before I sign|Which payment options would I have if I buy the travel plan, and is there a surcharge for card?
+@failed_debit
+de c c|Lastschrift geplatzt|Die Abbuchung am 1. konnte nicht erfolgen, weil mein Konto nicht gedeckt war. Wie hole ich das nach?
+en c c|Debit failed|My bank returned your direct debit this month. Should I transfer the amount myself?
+de c c|Rücklastschrift|Ich habe eine Mitteilung über eine Rücklastschrift bekommen. Bitte ziehen Sie den Betrag nächste Woche erneut ein.
+en c c||The collection bounced, please try again on the 15th.
+de c c|Gebühr für Rücklastschrift|Für die zurückgebuchte Zahlung wurde mir eine Gebühr berechnet. Muss ich die wirklich tragen? Der Fehler lag bei meiner Bank.
+en c c U|Will I lose cover?|The first payment didn't go through because my card was blocked abroad. I'm worried the insurance stops now. What do I have to pay and by when?
+de c r|Abbuchung bei unserem Au-pair|Bei Rosa ist der Einzug fehlgeschlagen. Wir übernehmen das. Auf welches Konto sollen wir zahlen?
+en c c|Bounced because of IBAN|I think the debit failed because one digit in the IBAN you have is wrong. The right one is DE00 7878 7878 7878 7878 00. Please collect again.
+es c c|Cargo devuelto|Hola, el banco devolvió el cobro de este mes. ¿Cómo puedo pagarlo?
+de i c ty|abbuchung|hat nich geklappt die abbuchung, was nun
+en i c nn|payment not go|Dear Sir, the bank say payment not possible. Please you take again next week, I have money then. Thank you
+de i c jo|Das Konto|Also das Geld ist jetzt da. Vorher nicht, deshalb kam es wohl zurück. Gehalt kam später als sonst. Sie hatten am 1. eingezogen. Bitte noch einmal versuchen.
+de i c em|Panik wegen Rücklastschrift|Oh nein, ich habe gerade gesehen, dass die Zahlung zurückging!! Bin ich jetzt ohne Schutz? Ich zahle sofort, sagen Sie mir nur wie!
+en i c fr||debit rejected, retry pls
+de i c th|AW: Beitragseinzug nicht möglich|Das war ein Versehen meiner Bank. Ziehen Sie bitte erneut ein.\n\n> leider konnte der Beitrag nicht eingezogen werden.\n> Bitte sorgen Sie für ausreichende Deckung.
+en b c 2=pol|Failed debit, new account|The debit failed because I closed that account. Here is the new one, please take the outstanding month from it: DE00 2424 2424 2424 2424 00.
+de b c 2=cla|Kontostand und Erstattung|Der Einzug ist geplatzt, weil ich gerade eine hohe Arztrechnung vorgestreckt habe. Ich überweise Freitag. Die Rechnung reiche ich separat ein.
+@reminder_received
+de c c|Mahnung erhalten|Ich habe eine Mahnung bekommen, verstehe aber nicht, welcher Monat offen sein soll. Bitte schlüsseln Sie das auf.
+en c c|Reminder letter|I got a payment reminder today. Which invoice is it about? As far as I know nothing is outstanding.
+de c c U|Zweite Mahnung|Heute kam die zweite Mahnung mit Frist bis Donnerstag. Ich habe nie eine erste gesehen. Was ist offen und wohin soll ich zahlen?
+en c c U|Final reminder|Your letter says this is the last reminder before cover is suspended. I will pay today, please confirm the exact amount and reference.
+de c c|Trotz Zahlung gemahnt|Ich habe am 3. überwiesen und am 10. trotzdem eine Zahlungserinnerung erhalten. Bitte prüfen Sie den Eingang.
+en c c||Why did I get a dunning letter?
+de c r|Mahnung an meine Tochter|Meine Tochter ist in Chile und hat eine Mahnung per Post an unsere Adresse bekommen. Wie viel ist offen? Ich begleiche es.
+en c e|Reminder for contract of our staff|We received a reminder for TEST-70001. Our records show the invoice was settled on the 2nd. Please reconcile.
+de c c|Mahngebühr|Ich zahle den Beitrag selbstverständlich, bitte aber um Erlass der Mahngebühr, da ich im Krankenstand war und die Post nicht öffnen konnte.
+tr c c|Ödeme hatırlatması|Merhaba, ödeme hatırlatması aldım ama ben ödedim. Kontrol eder misiniz?
+ru c c|Напоминание об оплате|Здравствуйте, я получил напоминание, хотя всё оплатил. Проверьте, пожалуйста.
+en i c em C|Stop threatening me|I paid! Yet you send me a reminder with fees on top. This is unacceptable, fix your bookkeeping.
+de i c ao U|||Zweite_Mahnung_Scan.pdf,Kontoauszug_Maerz.pdf
+en i c nn|letter money|I receive letter say I not pay. I pay already in bank. Please look
+de i c br|Post aus Deutschland|Liebe Leute,\nich bin seit einem Monat in einem Dorf in Laos mit sehr wenig Empfang, deshalb melde ich mich erst jetzt. Meine Nachbarin zu Hause schaut nach der Post und hat mir ein Foto geschickt. Offenbar ist es eine Zahlungserinnerung über den Februar. Ich dachte, alles läuft automatisch. Sagt mir, was offen ist, ich kümmere mich beim nächsten Besuch in der Stadt darum.
+en b c 2=can|Reminder after leaving|I got a reminder for April, but I told you I was leaving in March. I'm not paying that month, please check.
+de b c 2=pay S|Mahnung per E-Mail echt?|Ich habe eine E-Mail mit einer Mahnung bekommen, der Absender sieht seltsam aus. Ist bei mir wirklich etwas offen? Bevor ich zahle, möchte ich das von Ihnen hören.
+@double_charge
+de c c|Doppelt abgebucht|Diesen Monat wurde der Beitrag zweimal von meinem Konto eingezogen. Bitte erstatten Sie den zweiten Betrag.
+en c c|Charged twice|You collected the premium twice in May. Please return one of the payments.
+de c c|Zwei Abbuchungen|Am 1. und am 3. steht jeweils derselbe Betrag auf meinem Auszug. Ist das ein Fehler?|Kontoauszug.pdf
+en c c||Two debits this month, please check.
+de c r|Doppelte Zahlung für unseren Sohn|Wir haben per Dauerauftrag gezahlt und Sie haben zusätzlich bei ihm abgebucht. Bitte stellen Sie das richtig.
+en c c|Paid twice by mistake|I transferred the invoice amount manually and then the direct debit ran as well. Can you refund the extra or credit it against next month?
+de c c|Zwei Verträge, zwei Beträge?|Bei mir werden jeden Monat zwei Beiträge eingezogen, ich habe aber nur eine Versicherung gewollt. Bitte prüfen, ob etwas doppelt angelegt ist.
+en c e|Duplicate invoice|We seem to have been billed twice for the same intern and month, see the two invoice numbers attached.|inv_A.pdf,inv_B.pdf
+es c c|Cobro duplicado|Me han cobrado dos veces este mes. Solicito la devolución de uno de los cargos.
+en i c ns|double|hey my bank shows the same amount two times from you yesterday can you send one back i need it for food
+de i c sc|Doppelt?|Sie haben zweimal eingezogen. Ach nein, das zweite ist vom letzten Monat, der verspätet gebucht wurde. Oder doch nicht? Bitte schauen Sie nach, ich sehe zweimal 1. und 2. März.
+en i c em C|Double charge again|Second month in a row you take double. I'm furious. Sort it out and pay it back.
+de i c fr||doppelte abbuchung, bitte zurück
+en i c br|bank statement surprise|So I finally sat down to do my accounts, which I haven't done since arriving in Auckland, and between the coffee and the rent I noticed your premium appears two times on the same day in March. Could be me, could be you. I attached a screenshot.|statement.png
+mx i c ml|Doppelt|Hi, ihr habt me twice charged this month. Please check.
+de b c 2=can|Doppelt und Ende|Es wurde doppelt abgebucht. Bitte eins zurück. Unabhängig davon überlege ich, zum Sommer aufzuhören, dazu schreibe ich noch.
+en b c 2=pol|Twice charged, two accounts|You charged both my old and my new account. Please remove the old one from your records and refund that debit.
+@payment_confirmation
+de c c|Zahlungsnachweis|Ich brauche für meine Steuer eine Aufstellung aller gezahlten Beiträge im letzten Jahr.
+en c c|Receipt for premiums|Could you send me a receipt showing what I've paid so far? My scholarship reimburses it.
+de c c|Ist mein Geld angekommen?|Ich habe am Montag überwiesen. Ist der Betrag bei Ihnen eingegangen?
+en c c|Confirm payment received|Please confirm that my transfer of last week reached you, the visa office wants to see that the premium is paid.
+de c e|Kontoauszug für Buchhaltung|Bitte senden Sie uns eine Übersicht aller 2025 geleisteten Zahlungen zu unseren Mitarbeiterverträgen.
+en c c||Did my payment arrive?
+de c r|Bestätigung für den Förderverein|Der Förderverein erstattet unserer Tochter die Beiträge und verlangt eine Quittung mit Zeitraum und Summe.
+en c c|Annual statement|I need a yearly statement of premiums for my tax return back home, in English if possible.
+tr c c|Ödeme belgesi|Merhaba, ödediğim primler için bir makbuz gönderebilir misiniz?
+zh c c|缴费证明|您好，请给我开一份缴费证明。
+en i c nn|paper of payment|Please send me paper that I paid. For school. Thank you
+en i c br|scholarship stuff|Hello from Cusco, hope all is well. My scholarship office is doing its yearly round of paperwork and they want evidence for every cost I claim back from them, including insurance. They are strict: amount, dates, and proof it was actually paid, not just invoiced. Can you put that together for the period from August until now? Thanks so much, sorry for the bother.
+de i c ws|Re: Adressänderung|Nebenbei: Schicken Sie mir noch eine Bestätigung, dass März und April bezahlt sind.
+en i c mn|receipt|Need receipt for last payment\n\nSent from mobile
+de b c 2=pol|Bescheinigung über gezahlte Beiträge|Für das Amt brauche ich einen Nachweis, dass die Beiträge laufend bezahlt werden, nicht nur die Police.
+en b c 2=cla|Was it deducted?|Did you take my premium for June? I ask because I want to send a doctor's bill and don't want it refused for non-payment.
+@installment_or_delay
+de c c|Ratenzahlung|Den Jahresbeitrag kann ich nicht auf einmal aufbringen. Ist eine Zahlung in monatlichen Teilen möglich?
+en c c|Pay later|My stipend is late this month. Can I pay the premium two weeks later without losing cover?
+de c c|Aufschub|Bitte buchen Sie erst Mitte des Monats ab, mein Gehalt kommt immer am 15.
+en c c||Can I split this invoice into three parts?
+de c r|Stundung für unseren Sohn|Unser Sohn hat seinen Nebenjob verloren. Könnten Sie die nächsten zwei Beiträge stunden?
+en c c U|Can't pay this week|I've had an unexpected expense and cannot cover the amount due on Friday. I don't want the policy to lapse. Is there any arrangement?
+de c c|Zahlungsplan|Guten Tag,\nin meinem Konto sind durch ein Versehen drei Monatsbeiträge aufgelaufen. Ich möchte das ausgleichen, schaffe aber nicht alles auf einmal. Mein Vorschlag wäre, ab nächstem Monat jeweils den laufenden Beitrag plus ein Drittel des Rückstands zu zahlen, bis alles beglichen ist. Wäre das für Sie in Ordnung, und was muss ich dafür unterschreiben? Der Versicherungsschutz ist mir wichtig, ich bin in drei Wochen wieder auf Reisen.\nDanke im Voraus\nPetra Hoffmann
+en c c|Extension of due date|Could you give me until the end of the month for the outstanding amount?
+ru c c|Рассрочка|Здравствуйте, можно ли платить страховку частями?
+fr c c|Délai de paiement|Bonjour, puis-je obtenir un délai de deux semaines pour régler la prime ?
+en i c ns|money late|my money from home is late please dont cancel me i will pay next week promise
+de i c nn|bezahlen später|Hallo, ich kann nicht bezahlen jetzt. Ich bezahle in zwei Woche. Ist ok?
+en i c em|Please help|I lost my job last week and everything is falling apart. I can't pay the full amount now. Please tell me there is a way to pay bit by bit.
+de i c jo|Zahlung|Der Februar ist offen, ja. Ich war im Krankenhaus, davor schon knapp. Im April bekomme ich Nachzahlung. Bis dahin Raten, wenn es geht.
+mx i c ml|Raten possible?|Hi, can I pay in Raten? Der ganze Betrag is too much right now.
+de b c 2=can|Teilzahlung oder aufhören|Ich kann den Betrag nur in Raten zahlen. Falls das nicht geht, muss ich wohl kündigen, aber lieber wäre mir die Rate.
+en b c 2=pol|Move the debit and update my phone|Could the debit be collected on the 20th from now on? Also my number in your file is outdated.

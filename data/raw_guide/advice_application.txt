@@ -1,0 +1,106 @@
+@tariff_choice
+de c p|Welcher Tarif für meine Mutter?|Guten Tag,\nmein Vater besucht mich ab Mai für zehn Wochen aus Kolumbien. Ich weiß nicht, welche eurer Policen dafür gedacht ist. Können Sie mir einen Vorschlag machen?\nViele Grüße\nCamila Restrepo
+en c p|Which plan fits a work and travel year?|Hi there, I'm heading to New Zealand for a year on a working holiday and I'm confused by Care Travel, Care Travel PLUS and Care Global. Which one is meant for people like me?\nThanks, Jonas
+de c p|Studium in Deutschland|Hallo, ich fange im Herbst mein Masterstudium in Aachen an. Gibt es Care College und Care Student parallel? Worin liegt der Unterschied?
+en c r|Insurance for our au pair|We are hosting a young woman from Peru from August. As the host family we'd like to arrange her health cover. What would you suggest?\nThe Berger family
+de c p|Weltreise|Moin, wir sind als Paar 14 Monate unterwegs, davon drei in den USA. Was empfehlt ihr da?
+en c p|Retiring abroad|Dear Sir or Madam,\nmy husband and I, both German citizens, are moving to Portugal permanently next spring. We have been with a statutory fund all our lives and have no idea how private cover abroad works. Our daughter says the Expatriate products might be suitable, but she also mentioned something called Care Economy. We would appreciate a short explanation of the differences, and whether either can run for several years. We are not in a hurry but would like to be organised before the removal company comes in March.\nKind regards,\nHeinrich and Ute Sommer
+de c p||Suche eine Absicherung für zwei Semester in Seoul. Was passt?
+en c p|Nomad cover|I work remotely and move country every couple of months. Is there one policy that just follows me around, or do I need a new one each time?
+de c e|Entsendung nach Mexiko|Guten Morgen,\nwir entsenden zwei Techniker für 18 Monate nach Monterrey. Welche Ihrer Lösungen eignet sich für eine solche Entsendung, und kann die Firma Vertragspartnerin sein?\nMit freundlichen Grüßen\nSabine Ott, Personalabteilung
+fr c p|Quelle assurance choisir ?|Bonjour, je viens en Allemagne comme jeune fille au pair en septembre. Je ne comprends pas la différence entre vos contrats. Lequel me conseillez-vous ? Merci, Léa
+en i p nn|which insurance|Hello, I am come to Germany for learn language 6 month. I not know which assurance is good for me. Please you tell me.
+de i p ns|Frage|servus bin saisonarbeiter komme aus rumänien arbeite april bis oktober beim spargel was kann ich bei euch nehmen chef sagt ich muss selber suchen
+mx i p ml|Question about Versicherung|Hi, ich bin neu in Hamburg and my German is not great yet. Which Tarif would you recommend for a Sprachschüler, maybe the College one?
+en b p 2=pol|Switching?|I currently have your Care Travel but I'm staying on to study now. Is there a better product for students that I should take instead of just continuing this one?
+de b p|Zahnarzt wichtig|Ich überlege, bei Ihnen abzuschließen, und mir ist wichtig, dass Zahnbehandlungen dabei sind. In welchem Tarif ist das am besten geregelt?
+de b c 2=adv|Für meine Schwester|Ich bin selbst bei Ihnen versichert (TEST-48213). Jetzt kommt meine Schwester für ein halbes Jahr nach. Welcher Vertrag wäre für sie der richtige?
+@eligibility_age
+de c p|Alter meiner Mutter|Sehr geehrte Damen und Herren,\nmeine Mutter wird in diesem Jahr 74. Kann sie für einen Besuch von acht Wochen überhaupt noch versichert werden?\nMit freundlichen Grüßen\nOrhan Demir
+en c p|Age limit?|I'm 38 and going back to university. Am I too old for the student product?
+de c p|Mit 16 ins Ausland|Unsere Tochter ist 16 und macht ein Schuljahr in Irland. Darf sie selbst Versicherungsnehmerin sein oder müssen wir das machen?
+en c p||Can someone who already lives in Germany for two years still sign up?
+en c p|Eligibility for digital nomad|Hello team,\nI hold a Brazilian passport, I am registered nowhere at the moment and I'll be spending the next year between Spain, Greece and Italy while freelancing. Before I fill anything in I want to know whether someone with no fixed address in the EU is allowed to take out a policy with you at all. A friend was turned down elsewhere for exactly this reason and I would rather not waste an evening on a form.\nBest,\nRafael Nunes
+de c p|Schwanger|Ich bin im vierten Monat und ziehe für ein Jahr nach Chile. Kann ich jetzt noch abschließen?
+de c p|Vorerkrankung|Ich habe Diabetes. Nehmen Sie mich damit auf?
+en c r|Grandparents visiting|My in-laws are 81 and 79. Is there any option for them for a three week visit, or is there an upper age?
+de i p nn|alter frage|Guten tag, mein Vater hat 69 Jahre. Er kann bekommen Versicherung bei Ihnen für Besuch? Danke sehr
+en i p ty|to young??|my cousin is 17 and teh website dosnt let him choose the aupair one. is he to young
+de i p ns|ZU ALT?|BIN 66 WILL FÜR 5 MONATE ZU MEINEM SOHN NACH AUSTRALIEN GEHT DAS NOCH
+en i p fr||age limit au pair?
+zh c p|年龄限制|您好，我妈妈今年72岁，想来德国探亲三个月。请问这个年龄还能买保险吗？谢谢。
+tr c p|Yaş sınırı|Merhaba, babam 70 yaşında ve yazın Almanya'ya gelecek. Bu yaşta sigorta yaptırabilir mi?
+en b p|Is my condition covered if I apply?|I have asthma and I'm thinking about buying the travel plan. Would problems from it be paid for, or would you refuse me?
+de b p 2=pol|Noch berechtigt?|Mein Studium ist vorbei, ich suche jetzt Arbeit in Deutschland. Kann ich noch einen Studententarif neu abschließen oder gibt es etwas anderes für mich?
+en b r|Au pair turning 27|Our au pair turns 27 next month and we want to sign up a second year with her. Will she still qualify?
+@price_quote
+de c p|Angebot bitte|Guten Tag, was würde die Absicherung für eine Person, 24 Jahre, sechs Monate Australien, ungefähr kosten? Bitte um ein Angebot an mira.k@example.com.
+en c p|Quote for family|Could you send me a quote for two adults and two children (4 and 7) for a stay in Canada from July to December?
+de c p||Was kostet das pro Monat für Studierende?
+en c p|How much for 90 days|How much would 90 days of visitor cover be for someone aged 55?
+de c e|Kostenvoranschlag|Hallo,\nfür unser Budget brauchen wir eine Schätzung: 12 Praktikanten, jeweils drei Monate, Alter 20 bis 28. Was kommt da zusammen?\nDanke und Gruß\nT. Winkler
+en c p|Student budget|Hi, I've just got my admission letter from Leipzig and I'm trying to plan my money for the first year. I've seen a few numbers on comparison sites but they all differ and I don't know which are current. Could you tell me what I would actually pay each month as a 23 year old from Ghana, and whether the price changes after the first twelve months? If there is a cheaper option with fewer benefits I'd like to hear about that too, because my blocked account does not leave much room.\nThank you, Kwame Mensah
+de c p|Preis Reiserücktritt|Wir haben eine Reise für 3.200 Euro gebucht. Was kostet eine Rücktrittsabsicherung dafür?
+en c p|Price difference|Your site shows two different amounts for what looks like the same plan. Which price applies to a new customer?
+es c p|Presupuesto|Buenos días, quisiera saber cuánto cuesta el seguro para mi madre, 61 años, que viene dos meses a Alemania. Gracias.
+ru c p|Стоимость страховки|Здравствуйте! Сколько будет стоить страховка для студента на один семестр в Германии? Мне 22 года.
+de i p ty|prise|wieviel kostet das fü zwei monate thailnd? 31 jahre
+de i p br|Hallo aus Quito|Hallo liebes Team,\nich bin gerade noch in Ecuador bei meiner Familie, wir hatten eine große Feier und endlich habe ich Zeit, alles zu planen. Mein Flug geht im März, die Wohnung in Münster ist schon sicher, nur um die Versicherung habe ich mich noch gar nicht gekümmert. Meine Gastmutter meinte, ich soll bei euch fragen, was das im Monat kosten würde. Ich bin 21. Das Visum habe ich noch nicht beantragt, das mache ich nächste Woche.\nLiebe Grüße, Sofia
+en i p mn|quote?|need a price for 2 weeks japan\n\nSent from my iPhone
+de i p ws|Re: Newsletter Oktober|Ganz was anderes: Was nehmt ihr für drei Monate Südafrika, eine Person, 45?
+mx i p ml|Preis / price|Hello, can you tell me den monatlichen Beitrag für international students? Ich bin 25.
+en b c 2=adv|Cost to add partner|I'm already insured with you. What would I pay on top if my partner took out the same thing?
+de b p|Rabatt?|Gibt es bei jährlicher Zahlung einen Nachlass, wenn ich neu abschließe? Ich überlege noch.
+@application_error
+de c p|Antrag bricht ab|Hallo, ich wollte online abschließen, aber nach der Eingabe meines Geburtsdatums erscheint nur eine Fehlermeldung. Was mache ich?
+en c p|Cannot finish application|The online application stops at the page asking for my German address. I don't have one yet. How do I proceed?
+de c p|Land fehlt|Im Antragsformular kann ich mein Heimatland Eritrea nicht auswählen.
+en c p|Start date rejected|The form won't accept a start date more than a few months ahead. My flight is in the autumn. What now?
+de c p|Doppelt abgeschickt?|Ich habe den Antrag zweimal abgeschickt, weil die Seite hing. Bitte stellen Sie sicher, dass nicht zwei Verträge entstehen.
+en c p|No confirmation received|I filled in the whole application on Sunday evening and clicked submit. Nothing arrived in my inbox, not even in spam, and no money has been taken. I really don't know whether you have it. My visa appointment is on the 28th so I'd like to avoid starting over if it already went through. The name on the application is Priyanka Iyer, born 1999.
+de c p|Passnummer wird nicht angenommen|Das Feld für die Passnummer akzeptiert meine Nummer nicht, sie enthält einen Buchstaben am Ende.
+en c e|Application for our intern|While applying on behalf of our intern I keep getting "invalid combination of tariff and age". She is 29. What are we doing wrong?
+de i p ty|antrag gehtnicht|der antrag geht nicht, immer fehler beim absenden!!
+en i p ns|form broken|your form is broken i typed everything three times and every time it goes back to the start im so done
+de i p em C|Frechheit|Ich versuche seit einer Stunde, bei Ihnen abzuschließen, und jedes Mal stürzt der Antrag ab. So verliert man Kunden. Bitte schicken Sie mir einen anderen Weg.
+en i p ao|see screenshot||application_error.png
+de i p sc|Antragsfehler|Mein Antrag wurde mit falschem Geburtsjahr abgeschickt, bitte löschen. Nein, doch nicht löschen, es reicht, wenn Sie 1996 statt 1969 eintragen, bevor der Vertrag erstellt wird.
+fr c p|Erreur dans le formulaire|Bonjour, le formulaire de souscription refuse mon adresse en France. Comment faire ?
+en b p 2=por|Login needed to apply?|The application asks me for a portal password but I'm not a customer yet. I can't continue.
+de b p 2=pay|Zahlung im Antrag|Beim Abschluss wird meine Kreditkarte abgelehnt, deshalb kann ich den Antrag nicht beenden.
+en b p|Wrong product selected|I think I submitted an application for the wrong product a minute ago. It isn't confirmed yet. Can you swap it before it is processed?
+@visa_requirement
+de c p|Visum Schengen|Für das Besuchervisum meines Bruders verlangt die Botschaft eine Versicherung mit bestimmter Mindestsumme. Erfüllt eines Ihrer Angebote diese Vorgaben?
+en c p|Visa requirement|The German consulate in Lagos wants travel health insurance before they will look at my application. Which product do they accept?
+en c p||Does Care Visa Protect count for a Schengen visa?
+de c r|Verpflichtungserklärung|Ich lade meine Tante ein und habe eine Verpflichtungserklärung unterschrieben. Welche Versicherung muss ich vorher für sie abschließen?
+en c p|National visa for studies|I'm applying for a D visa to study in Mannheim. The checklist mentions health insurance from the day of entry. Can I buy something now that begins when I land?
+de c p|Blue Card|Für meinen Antrag auf die Blaue Karte brauche ich vorab einen Versicherungsschutz. Welcher Tarif wird von der Behörde anerkannt?
+en c p|If visa is refused|Before I buy: if my visa gets turned down, do I lose the premium?
+de c p|Austauschjahr USA|Unsere Austauschorganisation sagt, das J1-Visum stellt eigene Anforderungen an die Krankenversicherung. Decken Sie die ab?
+tr c p|Vize için sigorta|Merhaba, Alman konsolosluğu vize için seyahat sigortası istiyor. Hangi poliçeyi almam gerekiyor?
+zh c p|签证保险|您好，我正在申请德国学生签证，使馆要求提供医疗保险。请问应该买哪一种？
+de i p nn|visum versicherung|Hallo, ich brauche für Visa eine Versicherung. Welche nimmt die Botschaft? Ich habe Termin in Montag. U
+de i p br U|Eilig, Botschaftstermin|Guten Abend,\nich schreibe für meine Schwester, die in Nairobi lebt. Sie möchte seit Jahren einmal nach Europa kommen, und diesmal klappt es vielleicht, weil unsere Eltern Goldene Hochzeit feiern. Alle Unterlagen sind fast zusammen, die Einladung, die Kontoauszüge, der Flug ist reserviert. Der Termin bei der Botschaft ist übermorgen, und erst heute haben wir gesehen, dass auch eine Versicherung dabei sein muss. Was können wir so schnell abschließen?\nMit Dank, Grace Wanjiru
+en i p th|Fwd: visa checklist|Please see below, which one of your plans ticks this box?\n\n> From: Consulate\n> Applicants must present proof of medical insurance valid in all Schengen states.\n> Photographs must not be older than six months.
+en i p ty|visa insurence|hi wich insurence is ok for spouse visa germany thx
+mx i p ml|Visa Frage|Dear team, die Ausländerbehörde says my current travel card is not enough for the residence permit. What can I buy instead?
+de b c 2=pol U|Verlängerung Visum|Ich habe schon einen Vertrag bei Ihnen, aber die Behörde meint, für das nächste Visum reicht er nicht. Gibt es einen anderen Tarif, den ich abschließen kann? Termin ist in fünf Tagen.
+en b p 2=pol|Certificate before purchase?|The embassy wants an insurance certificate. If I apply today, do I get it immediately, or only after paying?
+@group_contract
+de c e|Gruppenvertrag Sprachschule|Guten Tag,\nwir sind eine Sprachschule in Freiburg mit etwa 200 Teilnehmenden pro Jahr. Können wir einen Rahmenvertrag abschließen, bei dem wir die Kursteilnehmer selbst anmelden?
+en c e|Group cover for interns|We take in around fifteen interns from abroad every summer. Is there a group policy so we don't have to do fifteen separate applications?
+de c p|Chorreise|Unser Chor fährt mit 34 Personen nach Namibia. Gibt es eine gemeinsame Police?
+en c e|Volunteer programme|Our NGO sends volunteers to Ghana for six to twelve months. We would like to discuss a collective contract.
+de c e|Au-pair-Agentur|Wir vermitteln jährlich rund 60 Au-pairs und hätten gern Konditionen für alle über einen Vertrag.
+en c r|Three students, one contract?|We're three friends starting the same course. Can we sign up together and get one bill?
+de c e|Studienkolleg|Sehr geehrte Damen und Herren,\nzum Wintersemester erwarten wir an unserem Studienkolleg 85 internationale Studierende. Bisher kümmert sich jede Person selbst um ihre Absicherung, was regelmäßig zu Lücken beim Semesterstart führt. Wir würden das gern zentral lösen. Bitte teilen Sie uns mit, ob ein Gruppenvertrag möglich ist, welche Mindestgröße gilt, wie An- und Abmeldungen während des Jahres laufen und wer jeweils die Rechnung erhält. Ein Gesprächstermin wäre uns recht.\nMit freundlichen Grüßen\nDr. Annette Vogel
+en c e|Seasonal workers|We hire about 40 harvest helpers from Poland and Georgia each season. Can the farm insure them as one group?
+en c e||Do you do group rates for 10+ people?
+es c e|Seguro de grupo|Somos una escuela de idiomas en Málaga y queremos asegurar a nuestros alumnos que van a Alemania. ¿Ofrecen contratos de grupo?
+de i e ns|gruppe|hallo wir sind 8 leute vom sportverein fliegen nach brasilien geht das zusammen oder jeder einzeln
+de i e jo|Klassenfahrt|Wir brauchen was für die Fahrt. Ach so, 28 Schüler und 3 Lehrkräfte. Es geht nach London im Juni. Wobei die Eltern vorher gefragt hatten, ob ein gemeinsamer Vertrag möglich ist, das war der Anlass. Zwei Schüler haben keinen deutschen Pass.
+en i e nn|many persons|We have company, 22 worker from India come to Germany. We want make one contract for all. How it is possible?
+de i e mn|Gruppenangebot|Brauchen Angebot für 12 Personen Messebau in der Schweiz.\n--\nMit freundlichen Grüßen\nR. Hahn, Montage GmbH\nDiese Nachricht kann vertrauliche Informationen enthalten.
+en b e 2=pol|Adding people|We're thinking of putting all new trainees under one agreement from next year. Two of them already hold individual policies with you. Could those move into it?
+de b e 2=adv|Rahmenvertrag und Preise|Bevor wir uns für einen Gruppenvertrag entscheiden: Was würde das pro Kopf kosten, und welcher Tarif wäre die Grundlage?

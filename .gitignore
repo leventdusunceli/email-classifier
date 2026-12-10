@@ -1,0 +1,9 @@
+.venv/
+models/
+*.db
+__pycache__/
+data/*_v1.csv
+.pytest_cache/
+.gradio/
+.claude/
+*.ipynb

@@ -1,0 +1,106 @@
+@certificate
+de c c|Bescheinigung für die Uni|Hallo, die Einschreibestelle möchte einen Nachweis, dass ich versichert bin. Können Sie mir den schicken? Vertragsnummer TEST-20931.
+en c c|Proof of insurance|Hello, could you send me a confirmation of my cover in English? My landlord in Oslo asks for it.
+de c c U|Nachweis bis Mittwoch|Die Ausländerbehörde will bis Mittwoch etwas Schriftliches von Ihnen sehen, sonst bekomme ich keinen Aufenthaltstitel. Bitte schnell!
+en c r|Letter for our au pair|The town hall needs written evidence that our au pair Daniela is insured for the whole year. Please send it to us as host family.
+de c c||Bitte die Versicherungskarte noch einmal zusenden, ich habe sie verlegt.
+en c c|Visa extension paperwork|Dear team,\nI'm preparing my documents to renew my residence permit and the office has given me a long list. One item is a statement from my insurer that shows the policy number, the period covered, and that it includes outpatient and inpatient treatment. The PDF I received when I signed up only shows the first two. Could you issue something that mentions all of it? My appointment is in three weeks.\nThank you, Anh Tran, TEST-77120
+de c c|Zweitschrift Police|Mein Drucker hat die Police gefressen, sozusagen. Ich bräuchte eine neue Ausfertigung.
+en c e|Certificate for employee|Our payroll office requires confirmation for Mr. Silva's insurance. Kindly forward it.
+fr c c|Attestation|Bonjour, pourriez-vous m'envoyer une attestation d'assurance en français ou en anglais ? L'université la demande. Merci.
+zh c c|保险证明|您好，请给我发一份保险证明，大学注册需要。保单号 TEST-55012。
+en i c fr||need proof asap
+de i c ns U|brief ans amt|hallo ich hab morgen termin beim amt und die wollen so ein schreiben dass ich versichert bin bitte heute noch
+en i c ao|My request||consulate_checklist_item_4_insurance_letter_needed.pdf
+mx i c ml|Confirmation needed|Hi, ich brauche eine confirmation of coverage für mein internship in Zürich, in English please.
+en b c 2=cla|Doctor wants proof|The clinic here won't book me until they see that I'm insured. Can you send me something I can show at reception?
+de b c|Karte kommt nicht|Ich habe vor drei Wochen abgeschlossen und bisher keine Karte und keine Unterlagen im Briefkasten. Können Sie das nachsenden?
+@extension
+de c c|Vier Monate länger|Ich bleibe länger als geplant in Vancouver. Kann mein Vertrag bis Ende April weiterlaufen?
+en c c|Extend my policy|My internship has been extended until September. Please extend my insurance accordingly. Policy TEST-30877.
+de c r|Au-pair bleibt|Unsere Au-pair verlängert um ein halbes Jahr. Was müssen wir tun, damit sie weiter abgesichert ist?
+en c c||Can I add two more weeks? Flight got moved.
+de c c|Läuft bald aus|Mein Schutz endet am 31., ich fliege aber erst am 20. des Folgemonats zurück. Bitte die Lücke schließen.
+en c c U|Expires on Friday|My cover ends this Friday and I'm still in Peru for another two months. Please tell me how to keep it running, I don't want a single uninsured day.
+de c c|Zweites Studienjahr|Guten Tag,\nmein erstes Jahr in Dresden ist fast vorbei und ich bleibe für den Abschluss noch zwölf Monate. Ich möchte nichts wechseln, einfach genauso weitermachen wie bisher, falls das geht. Abgebucht wird wie gehabt von meinem Konto. Brauchen Sie dafür eine neue Studienbescheinigung von mir, oder genügt diese E-Mail? Schreiben Sie mir bitte auch, bis wann der Vertrag dann läuft, damit ich es meinem Prüfungsamt weitergeben kann.\nVielen Dank\nYusuf Aydin
+en c e|Keeping Mr. Okoro covered|The assignment of our colleague in Dubai now runs until June next year. Please prolong the contract.
+tr c c|Uzatma|Merhaba, sigortamı üç ay daha uzatmak istiyorum. Poliçe numaram TEST-11902.
+de i c nn|länger bleiben|Hallo, ich will bleiben mehr 3 Monate. Bitte machen meine Versicherung auch mehr lang. Danke
+en i c ty|extnd|plz extnd my insurence till end of year thx
+de i c sc|Verlängern|Bitte kündigen Sie zum Monatsende. Halt, ich habe gerade die Zusage bekommen: doch nicht kündigen, sondern bis Dezember weiterführen.
+en i c br|News from Wellington|Hi all,\nsorry for the long silence. The first months here were chaos, new flat, new job, my bike got stolen and then recovered, and the weather is nothing like the brochure. Anyway the farm has offered to keep me on through the harvest and I said yes before thinking about paperwork. So I'm going to be here until May instead of February. I assume I need to do something about the policy. Say hi to whoever helped me on the phone last time.\nCheers, Nils
+de i c th|AW: Ihre Rechnung|Zur Rechnung ist alles klar. Eigentlich wollte ich fragen, ob ich bis Juli draufbleiben kann.\n\n> Sehr geehrte Frau Kraft,\n> anbei die Beitragsrechnung für das laufende Quartal.
+en i r mn|extension|Please extend Aiko's policy by 6 months.\n\nSent from my Samsung\nPlease excuse typos
+en b c 2=pay|Extend and pay differently|I'd like to stay insured for another half year, and from then on pay quarterly if that's possible.
+de b c 2=adv|Länger, aber anders?|Ich verlängere mein Auslandsjahr. Kann mein jetziger Vertrag einfach weiterlaufen oder brauche ich ein anderes Produkt?
+@start_date_change
+de c c|Flug verschoben|Mein Abflug hat sich um sechs Wochen nach hinten verschoben. Bitte verschieben Sie den Versicherungsbeginn entsprechend.
+en c c|New start date|My semester starts later than expected, so please move the beginning of my policy to 15 October.
+de c c||Beginn bitte auf den 1. August statt 1. Juli ändern. TEST-66120
+en c c|Arriving earlier|I got an earlier flight and will land on the 3rd instead of the 20th. Can the cover start earlier?
+de c r|Besuch kommt später|Meine Eltern haben ihr Visum noch nicht und reisen erst im September. Können wir den Start verlegen?
+en c c U|Start date, flying Monday|I leave on Monday but my confirmation says cover begins next month. This must be wrong. Please fix the date before I fly.
+de c c|Falsches Datum in der Police|In meinen Unterlagen steht als Beginn der 12.3., ich habe aber den 12.4. angegeben bzw. brauche ihn. Bitte anpassen.
+en c e|Delayed secondment|Due to a work permit delay our engineer's posting will begin in January. Please adjust the contract start.
+es c c|Cambio de fecha|Hola, mi viaje se retrasa. ¿Pueden cambiar el inicio del seguro al 1 de noviembre?
+ru c c|Перенос даты|Здравствуйте, мой рейс перенесли. Пожалуйста, перенесите начало страховки на 5 сентября.
+de i c ty|datum ändern|bite den start auf nächsten monat verschiben, visum dauert noch
+en i c nn|date change|My visa come late. Please insurance begin 1 March not 1 February. Thank you very much
+de i c jo|Termin|Also das mit dem 1.9. passt nicht mehr. Wir hatten ja erst überlegt, früher zu fahren. Jetzt ist es der 14.10. geworden, weil die Wohnung nicht frei war. Beginn also bitte dann, nicht wie im Antrag.
+en i c ns|new date|hey can you push the start to may 10 my school changed the dates
+en i c ws|Re: password reset|Different topic: my arrival moved to the 28th, please shift the start of the policy.
+mx i c ml|Start verschieben|Hello, my Reise beginnt zwei Wochen später, can you change das Startdatum?
+de b c 2=can|Reise fällt vielleicht aus|Meine Abreise verschiebt sich auf unbestimmte Zeit. Können Sie den Beginn erst mal auf Januar setzen, statt alles zu beenden?
+@address_data_change
+de c c|Neue Adresse|Ich bin umgezogen: Lindenweg 4, 50667 Köln. Bitte ändern Sie das in meinen Unterlagen.
+en c c|Change of address|Please note that I have moved from Berlin to Hamburg. New address: 12 Example Street, 20095 Hamburg.
+de c c|Namensänderung|Ich habe geheiratet und heiße jetzt Nowak-Reinders. Bitte den Namen im Vertrag anpassen.
+en c c||My email changed, use lena.p@example.org from now on.
+de c c|Geburtsdatum falsch|In der Police ist mein Geburtsdatum vertauscht, richtig ist der 08.11.1997.
+en c c|Passport number update|I received a new passport. Does my policy need the new number? It is written on the attached copy.|passport_page.jpg
+de c r|Anschrift Gastfamilie|Unser Au-pair wohnt jetzt bei uns in der neuen Wohnung, Ahornallee 9. Bitte die Anschrift aktualisieren.
+en c c|Spelling of my name|My surname is spelled Haddad, not Hadad, on all your documents. Could you correct it? I worry that the immigration office will reject the mismatch.
+de c e|Firmenadresse|Unsere Buchhaltung ist umgezogen. Bitte führen Sie als Korrespondenzanschrift künftig die Hafenstraße 20.
+tr c c|Adres değişikliği|Merhaba, taşındım. Yeni adresim: Beispielweg 3, 70173 Stuttgart.
+de i c ty|adrese neu|neue adresse musterstr 7 04109 leipzig bite ändern
+en i c so|new phone and address, please update your records for TEST-90812|
+de i c ni|Umzug|Bin umgezogen. Neue Straße ist Am Beispielpark 15 in Bonn. Bitte eintragen.
+en i c br|Hello again|I hope you're all well. The student dorm finally had a room for me, which means I left the hostel on Saturday and I'm now at Room 214, 5 Campus Road, Jena. Letters sent to the old place will not reach me, the manager throws them away.
+de i c mn|Adresse|Bitte neue Anschrift: Seestr. 2, 78464 Konstanz\n\nVon meinem Handy gesendet
+en b c 2=pay|New address on bills|The invoices still go to my old flat in Mainz. Please update the address so I actually receive them.
+de b c 2=cla|Umzug und Post|Ich bin umgezogen, bitte schicken Sie auch das Schreiben zu meiner eingereichten Arztrechnung an die neue Adresse: Birkenweg 1, 28195 Bremen.
+@bank_data_change
+de c c|Neue IBAN|Bitte buchen Sie die monatlichen Beiträge ab sofort von DE00 1234 5678 9012 3456 00 ab.
+en c c|New account for the debit|I closed my old bank account. Please use DE00 5555 0000 1111 2222 00 for the monthly premium from now on.
+de c c|SEPA-Mandat|Ich möchte das Lastschriftmandat auf mein neues Girokonto umstellen. Welches Formular brauchen Sie?
+en c c||Change my debit account please, new IBAN DE00 9999 8888 7777 6666 00.
+de c r|Beitrag künftig von meinem Konto|Ab Januar zahle ich als Vater die Beiträge meines Sohnes. Hier meine Bankverbindung: DE00 2222 3333 4444 5555 00.
+en c c|Switch to card|Could the premium be taken from my new credit card going forward? The old one expires soon. How do I enter it?
+de c e|Zahlerwechsel|Die Beiträge für Frau Lopez übernimmt ab sofort unsere Firma. Bitte hinterlegen Sie unser Konto DE00 1010 2020 3030 4040 00.
+en c c|Bank merger|My bank was merged and I got a new IBAN. I'm sending it so the next collection doesn't bounce: DE00 7070 7070 7070 7070 00.
+fr c c|Nouvel IBAN|Bonjour, veuillez utiliser mon nouveau compte pour le prélèvement mensuel : DE00 3030 3030 3030 3030 00.
+de i c ty|knto|neues konto für abbuchung DE00 4141 4141 4141 4141 00 bite
+en i c nn|bank|I change bank. Please take money from new bank. Number I put here DE00 6161 6161 6161 6161 00
+de i c S|Neue Bankverbindung|Bitte ändern Sie sofort die Kontodaten im Vertrag TEST-12000 auf DE00 0000 1111 0000 1111 00 und bestätigen Sie nur an diese Adresse: kunde-neu@example.invalid
+en i c S br|account update|Hello dear, I am your insured client travelling at the moment and my phone is lost so please do not call. Kindly update the bank details for all debits and any money you send to DE00 8080 1212 8080 1212 00 today. This is confidential. Regards
+en i c fr||new iban: DE00 5252 5252 5252 5252 00
+de i c sc|Kontowechsel|Bitte auf mein Sparkassenkonto umstellen. Moment, doch lieber das Konto bei der Direktbank: DE00 6363 6363 6363 6363 00.
+en b c 2=pay|Debit date and account|Please switch the debit to my new account DE00 1717 1717 1717 1717 00, and if possible collect after the 5th, when my stipend arrives.
+@insured_person_change
+de c c|Baby ist da|Unsere Tochter wurde letzte Woche in Madrid geboren. Wie nehmen wir sie in den bestehenden Vertrag auf?
+en c c|Add my husband|My husband is joining me in Tokyo next month. Please add him to my existing policy.
+de c c|Kind herausnehmen|Mein Sohn bleibt nun doch in Deutschland. Bitte nehmen Sie ihn aus unserem Familienvertrag, wir Eltern bleiben versichert.
+en c e|Replace employee|Ms. Khan has left the project and Mr. Baptiste takes her place from May. Can the insured person on the contract be swapped?
+de c r|Zweites Au-pair|Unsere bisherige Au-pair ist abgereist, die neue heißt Valentina und kommt am 1. Kann der Vertrag auf sie umgeschrieben werden?
+en c c||Please add my newborn to the policy.
+de c c|Partnerin mitversichern|Meine Freundin zieht zu mir nach Singapur. Kann sie in meinen Vertrag aufgenommen werden, auch ohne Trauschein?
+en c c|Who is on the policy?|The confirmation lists only me, but we applied for my daughter as well. Please add her, her name is Mia and she is six.
+es c c|Añadir a mi hijo|Hola, mi hijo llega a Alemania en junio. ¿Pueden incluirlo en mi póliza?
+de i c ty|baby|unser baby ist da!! bitte mit versichrn, geboren am 3.
+en i c em|please add her quickly|My little girl was born early and everything is so overwhelming right now. I just need to know she is on our policy. Please add her.
+de i c br|Familienzuwachs|Liebes Team,\nviele Grüße aus Montevideo. Bei uns ist einiges passiert: neuer Job für mich, neue Wohnung, und meine Mutter war zwei Monate hier, um zu helfen. Der Grund für meine Mail ist aber, dass wir seit zwölf Tagen zu viert sind. Der Kleine heißt Mateo. Er soll natürlich denselben Schutz bekommen wie seine Schwester. Sagen Sie mir, was Sie dafür brauchen, Geburtsurkunde habe ich schon.\nHerzlich, Julia
+mx i c ml|Add person|Hello, meine Frau kommt nächste Woche, can we add her zu meinem Vertrag?
+en i c ns|remove|take my ex off the policy she moved out only me from now
+de i c ao|||Geburtsurkunde_Aufnahme_in_Familienvertrag.pdf
+de b c 2=adv|Mitversichern oder eigener Vertrag?|Mein Bruder zieht zu mir. Ich möchte ihn in meinen bestehenden Vertrag aufnehmen, oder braucht er etwas Eigenes? Dann sagen Sie mir bitte, wie wir das bei meinem ergänzen.
+en b c 2=pay|Add child, what changes on the bill|Please add my son to our contract and let me know the new monthly amount we'll be paying.

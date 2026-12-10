@@ -1,0 +1,106 @@
+@cancel_policy
+de c c|Kündigung|Sehr geehrte Damen und Herren,\nhiermit kündige ich meinen Vertrag TEST-41822 zum nächstmöglichen Termin. Bitte bestätigen Sie mir das schriftlich.\nMit freundlichen Grüßen\nLukas Brandt
+en c c|Cancel my policy|Please terminate my insurance at the end of this month. Policy number TEST-29381.
+de c c||Ich brauche den Vertrag ab April nicht mehr, bitte beenden.
+en c c|No longer needed|I've got cover through my university now, so you can stop mine from the first of next month.
+de c e|Beendigung für Mitarbeiter|Herr Petrov scheidet zum 30.6. aus. Bitte lösen Sie seinen Vertrag zu diesem Datum auf.
+en c r|Our au pair has left|Karina's year with us is over and she flew home yesterday. Please close her contract.
+de c c|Schluss zum Jahresende|Ich möchte zum 31.12. aussteigen. Es lag nicht an Ihnen, ich ziehe nur zurück nach Österreich und bin dort anders abgesichert.
+en c c|Ending the contract|Hello,\nI have been a customer for almost two years and I want to say that everything went fine whenever I needed you. My circumstances have changed though: I have started a permanent job here in Frankfurt and from now on I'm covered by the public system. So there is no point in keeping both. Could you tell me what notice applies, close the policy at the earliest date possible, and stop the monthly debit afterwards? If you need a letter with a handwritten signature, tell me where to send it.\nBest regards,\nMarco Bianchi
+fr c c|Résiliation|Bonjour, je souhaite résilier mon contrat d'assurance à la fin du mois. Merci de confirmer.
+tr c c|İptal|Merhaba, ay sonunda sigortamı iptal etmek istiyorum. Poliçe: TEST-33210.
+en i c fr||pls cancel
+de i c em C|Es reicht|Nach dem dritten Schreiben ohne Antwort habe ich genug. Beenden Sie den Vertrag. Sofort.
+en i c nn|stop insurance|I want to finish my insurance because I go back my country. How I can do?
+de i c ws|Re: Frage zur Zahnreinigung|Hat sich erledigt. Ich möchte den Vertrag auslaufen lassen, nicht verlängern, und keine weitere Abbuchung.
+en i c sc|insurance|Can you extend my policy to August? Actually forget that, I'm not staying after all, end it on 31 May.
+de b c 2=pay|Nicht mehr abbuchen|Buchen Sie bitte nichts mehr ab. Ich bin seit diesem Monat über die Familienversicherung meines Mannes abgedeckt und will aus dem Vertrag.
+@withdrawal
+de c c|Widerruf|Ich widerrufe den am 2. abgeschlossenen Vertrag innerhalb der Frist. Bitte bestätigen Sie den Widerruf.
+en c c|Withdrawal|I signed up three days ago and I want to withdraw from the contract. Please confirm and refund anything already taken.
+de c c|Doch nicht|Ich habe gestern online abgeschlossen und es mir anders überlegt. Bitte machen Sie das rückgängig.
+en c c|Changed my mind|I bought the policy last week, but my employer offers one for free. Can I still back out?
+de c r|Widerruf im Namen meiner Tochter|Meine Tochter hat versehentlich zwei Policen abgeschlossen. Wir widerrufen die zweite.
+en c c||I withdraw my application from Monday.
+de c c|Widerrufsrecht|Gilt für meinen Vertrag ein Widerrufsrecht? Falls ja, mache ich hiermit davon Gebrauch.
+en c c|Revoke contract|I hereby revoke the contract concluded online on the 14th. No services have been used. Please repay the first premium to the account it came from.
+es c c|Desistimiento|Hola, contraté el seguro ayer y quiero anularlo. Por favor confirmen.
+zh c c|撤销合同|您好，我三天前购买了保险，现在想撤销合同，请退款并确认。
+de i c ty|widrruf|will widerrufen hab das falsche geklickt
+en i c ns|undo please|i signed up by accident my friend used my laptop please undo it before you charge me
+de i c br|Rückgängig|Hallo, ich war am Wochenende etwas voreilig. Meine Mitbewohnerin hat mir erzählt, wie wichtig eine Absicherung ist, und ich habe noch am selben Abend alles ausgefüllt. Heute habe ich mit meiner Mutter telefoniert, und es stellt sich heraus, dass sie mich schon seit Monaten privat mitversichert hat, ohne mir etwas zu sagen. Ich möchte meinen neuen Vertrag also zurücknehmen, solange das noch geht.\nGruß, Fatma
+mx i c ml|Widerruf / withdrawal|Hi, I want to widerrufen the Vertrag from last Tuesday.
+de b c 2=adv|Falsches Produkt|Ich möchte den gestrigen Abschluss widerrufen. Danach würde ich gern wissen, ob es etwas Passenderes gibt.
+en b c|Take it back|About the thing I ordered from you on Saturday: I'd like to send it all back, so to speak, and not be bound by it.
+de b c S|Widerruf und Auszahlung|Ich widerrufe. Überweisen Sie die Erstattung aber nicht auf das Zahlungskonto, sondern an DE00 4545 4545 4545 4545 00 meines Bekannten.
+@visa_refused
+de c c|Visum abgelehnt|Mein Visum wurde nicht erteilt, ich reise also nicht ein. Bitte stornieren Sie den Vertrag und erstatten Sie den Beitrag.
+en c c|Visa rejected|Unfortunately the embassy refused my visa. I attach the letter. Please cancel and refund the premium.|refusal_letter.pdf
+de c r|Eltern dürfen nicht kommen|Die Botschaft hat meinen Eltern die Einreise verweigert. Wir hätten gern das Geld für die Versicherung zurück.
+en c c||Visa denied, I need my money back.
+de c c|Ablehnungsbescheid|Anbei der Ablehnungsbescheid des Konsulats. Der Schutz wird damit hinfällig.|Bescheid_Konsulat.pdf
+en c c|Not coming to Germany|I will not be able to enter Germany after all, the authorities did not approve my application. What happens to the six months I already paid?
+de c c|Rückzahlung nach Visumverweigerung|Guten Tag,\nich hatte für meinen geplanten Sprachkurs in Köln die Versicherung vorab bezahlt, weil die Botschaft sie im Termin sehen wollte. Nun kam nach elf Wochen Wartezeit die Absage, ohne ausführliche Begründung. Ich werde Widerspruch einlegen, rechne aber nicht damit, dass sich noch etwas bis Kursbeginn tut. Bitte heben Sie den Vertrag auf und überweisen Sie mir den Betrag zurück. Falls Sie ein Original des Bescheids brauchen, kann mein Bruder es vorbeibringen.\nMit freundlichen Grüßen\nIbrahim Sesay
+en c r|Our guest's visa|The visa for our visitor from Pakistan was turned down. We paid the premium for her. How do we get it refunded?
+ru c c|Отказ в визе|Здравствуйте, мне отказали в визе. Прошу расторгнуть договор и вернуть деньги.
+fr c c|Visa refusé|Bonjour, mon visa a été refusé. Je demande l'annulation du contrat et le remboursement.
+de i c nn|visa nicht bekommen|Hallo, ich habe kein Visum bekommen. Ich habe schon bezahlt 3 Monat. Wie bekomme ich Geld zurück?
+en i c ty|visa no|visa not aproved!! pls give money back i paid for 1 year
+en i c U em|URGENT refund visa refusal|I'm desperate. The visa was refused and that premium was half a month of my family's income. I need it back this week for the rent.
+en i c th|Fwd: Decision on your application|See below. So I won't need the insurance.\n\n> We regret to inform you that your visa application has not been successful.
+de i c br|Schlechte Nachrichten|Hallo, ich hatte euch ja im Sommer ganz begeistert geschrieben, dass ich endlich nach Deutschland komme. Die Wohnung war gefunden, der Arbeitsvertrag unterschrieben, sogar einen Deutschkurs hatte ich schon belegt. Gestern kam der Brief: kein Visum. Ich weiß noch nicht, wie es weitergeht. Das Geld für die Versicherung kann ich im Moment gut brauchen.
+mx i c ml|Visa Absage|Dear Team, mein Visa wurde rejected, so I don't need the policy. Bitte refund.
+@early_departure
+de c c|Frühere Rückkehr|Ich bin schon im Februar wieder zu Hause, vier Monate früher als geplant. Bekomme ich die restlichen Beiträge erstattet?
+en c c|Leaving early|I'm going home two months early because of a family matter. Please end the policy on the 10th and refund the unused part.
+de c c|Abbruch Au-pair-Jahr|Ich habe mein Au-pair-Jahr abgebrochen und fliege am Samstag. Bitte den Vertrag zum Abflugtag beenden.
+en c e|Early return of our employee|Our colleague returns from Shanghai in March, not December. Kindly shorten the policy and credit us the difference.
+de c r|Au-pair früher abgereist|Unsere Au-pair ist bereits am 4. abgereist. Wir haben den ganzen Monat bezahlt. Gibt es etwas zurück?
+en c c||Back home already. Stop cover and refund the rest.
+de c c|Semester abgebrochen|Ich habe mein Auslandssemester aus gesundheitlichen Gründen beendet und bin wieder in Wien. Bitte rechnen Sie den Vertrag taggenau ab.
+en c c|Flying back next week|My project in Nairobi was cut short. I fly back next week. What do I need to send so that I stop paying from that date?
+tr c c|Erken dönüş|Merhaba, Almanya'dan erken ayrılıyorum. Kalan primi geri alabilir miyim?
+es c c|Regreso anticipado|Vuelvo a mi país antes de lo previsto. Quiero cancelar el seguro y recibir el reembolso de los meses restantes.
+de i c ty|früher zurück|bin ab 1. wieder in dtl, bitte beenden und rest zurück
+en i c nn|go home early|I go back to Vietnam early. The money for rest month, please give back to my account.
+de i c jo|Rückreise|Der Flug ist am 8. Oktober. Vorher noch: Ich hatte bis Jahresende gezahlt. Mein Chef hat das Praktikum beendet, deshalb die ganze Sache. Also Vertrag zum 8. schließen und den Rest erstatten, wenn das so vorgesehen ist.
+en i c ns|early|left usa last month forgot to tell you still paying please stop and send back
+de i c mn|Abreise|Bin schon abgereist, bitte Vertrag beenden.\nGesendet von meinem iPhone
+en b c 2=cla|Going home after surgery|I'm being flown home after my knee operation and won't return. The hospital bill is a separate matter that I'll send later; for now please end my policy on the day I leave and refund the remainder.
+de b c 2=pol|Kürzen statt kündigen|Statt bis August bleibe ich nur bis Mai. Bitte verkürzen Sie die Laufzeit und zahlen Sie zu viel Gezahltes zurück.
+@switch_insurer
+de c c|Wechsel in die GKV|Ab 1.3. bin ich gesetzlich versichert, die Mitgliedsbescheinigung hängt an. Bitte beenden Sie meinen Vertrag rückwirkend zu diesem Tag.|Mitgliedsbescheinigung.pdf
+en c c|Switching to public insurance|I started a job and joined a statutory health fund. Please cancel my private cover from my first working day.
+de c c|Anbieterwechsel|Ich wechsle zum nächsten Ersten zu einem anderen Versicherer. Bitte bestätigen Sie das Vertragsende.
+en c c|Moving to another provider|I found an offer elsewhere that includes dental for less, so I'll be leaving. Please close my account at the end of the term.
+de c c|Pflichtversicherung als Werkstudent|Durch meinen neuen Job bin ich versicherungspflichtig geworden. Was muss ich tun, damit bei Ihnen nichts doppelt läuft?
+en c e|Company scheme|From January all our staff abroad move to a company-wide scheme with another carrier. Please end the three policies listed under TEST-70001.
+de c r|Familienversicherung|Mein Sohn ist jetzt über meine Kasse familienversichert. Sein Vertrag bei Ihnen kann weg.
+en c c||I'm with another insurer now. Close mine.
+de c c|Rückwirkender Wechsel|Guten Tag,\ndie Krankenkasse hat mich nachträglich zum 1. Januar aufgenommen, die Bestätigung ist aber erst jetzt bei mir angekommen. Das bedeutet, dass ich drei Monate lang doppelt abgesichert war und bei Ihnen weiter gezahlt habe. Ich bitte Sie, den Vertrag zum 31. Dezember zu beenden und die seitdem abgebuchten Beiträge zurückzuüberweisen. In dieser Zeit habe ich bei Ihnen keine Rechnungen eingereicht.\nViele Grüße\nElif Kaya
+ru c c|Переход к другому страховщику|Здравствуйте, с первого числа я застрахован в другой компании. Прошу прекратить договор.
+zh c c|换保险公司|您好，我下个月开始参加法定医疗保险，请取消现在的合同。
+de i c ty|wechsl|bin jetz bei der aok bitte kündigen
+en i c br|update from me|Hope you're fine. Lots of changes: I finished the thesis, got hired, moved to Stuttgart and HR signed me up with a public fund last week. I suppose that means I don't need you any more, so please wind things up.
+de i c C|Warum wird noch abgebucht?|Ich hatte Ihnen vor zwei Monaten mitgeteilt, dass ich gewechselt habe. Trotzdem läuft der Vertrag weiter. Bitte endlich beenden und das Geld zurück.
+en i c so|switching to TK on 1st, please cancel TEST-12345|
+mx i c ml|Insurance Wechsel|Hi, ich habe jetzt a public Krankenkasse, please cancel my contract.
+de b c 2=pol|Letzter Nachweis|Ich wechsle den Anbieter. Bitte beenden Sie den Vertrag und stellen Sie mir eine Bestätigung über die bisherige Laufzeit für die neue Versicherung aus.
+@refund_status
+de c c|Wo bleibt die Rückzahlung?|Mein Vertrag wurde vor sechs Wochen aufgehoben, die Gutschrift ist noch nicht da. Wann kommt sie?
+en c c|Refund status|You confirmed the cancellation in September. When can I expect the premium back?
+de c c||Wie ist der Stand meiner Beitragserstattung?
+en c c|Still waiting|I was told the unused premium would be returned within a few weeks. It's been two months. Can you check?
+de c r|Erstattung für unser Au-pair|Wir warten noch auf die Rückzahlung zum Vertrag von Frau Mamani. Ist sie schon angewiesen?
+en c c|Which account?|Before you send back the premium from my cancelled policy: please use my home account, not the German one, which is closed.
+de c c C|Immer noch kein Geld|Seit März warte ich auf die zugesagte Rückzahlung. Ich finde das nicht in Ordnung. Nennen Sie mir bitte ein Datum.
+en c c C|Third time asking|This is the third time I write about the money you owe me from the cancellation. Nobody replies. Transfer it or tell me why not.
+fr c c|Remboursement en attente|Bonjour, mon contrat est résilié depuis janvier mais je n'ai toujours pas reçu le remboursement. Pouvez-vous vérifier ?
+es c c|Estado del reembolso|¿Cuándo recibiré la devolución de la prima de mi póliza cancelada?
+de i c ty|geld zurük?|wann kommt mein geld von der stonierung
+en i c fr||refund where
+de i c th|AW: Kündigungsbestätigung|Danke, aber unten steht etwas von Rückzahlung. Angekommen ist nichts.\n\n> Wir bestätigen das Vertragsende zum 30.04.\n> Ein etwaiges Guthaben wird erstattet.
+en i c ns em|where is it|its been ages since i cancelled and nothing came i really need that money pls pls check
+en i c ni|refund|I cancelled a while ago. Has the money been sent?
+de b c 2=pay|Abgebucht nach Kündigung|Obwohl Sie das Vertragsende bestätigt haben, wurde im Mai noch einmal abgebucht. Bitte zahlen Sie den Betrag zurück.
+en b c 2=pay|Charged after cancelling|You took another premium yesterday although my policy ended last month. Please send it back and make sure it stops.

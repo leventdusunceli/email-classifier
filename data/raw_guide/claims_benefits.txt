@@ -1,0 +1,114 @@
+@invoice_submission
+de c c|Arztrechnung|Anbei die Rechnung vom Hausarzt in Lissabon über 85 Euro. Bitte um Erstattung auf mein Konto. TEST-23456.|rechnung_arzt.pdf
+en c c|Doctor's bill attached|Hello, I saw a doctor in Sydney for an ear infection. I attach the invoice and the pharmacy receipt. Please reimburse me.|invoice.pdf,receipt.jpg
+de c m|Liquidation Praxis|Sehr geehrte Damen und Herren,\nwir übersenden die Abrechnung für die Behandlung Ihres Versicherten Herrn Quispe vom 12.03. mit Bitte um Ausgleich.|abrechnung.pdf
+en c c||Pharmacy receipts attached, please pay me back.|receipts.zip
+de c c|Brille kaputt, neue gekauft|Ich habe im Anhang den Beleg für die neuen Gläser, die mir der Augenarzt verschrieben hat. Was davon bekomme ich zurück?|optiker.pdf
+en c b|Invoice for our insured client|On behalf of my client Ms. Dube I'm forwarding the hospital invoice for settlement.|hospital_bill.pdf
+en i c br|Greetings from Hanoi|Hi!\nThe project is going well, though the humidity is something else and I've learned to carry two shirts. Last Thursday I ate something at a street stall that did not agree with me at all, and after a rough night my colleague drove me to the international clinic. They gave me fluids and tablets and I was fine by Saturday. I paid on the spot. I'm sending you the paperwork now so I don't forget, as I did last time.|clinic_papers.pdf
+@claim_status
+de c c|Stand meiner Einreichung|Vor vier Wochen habe ich zwei Arztrechnungen eingereicht. Wann kann ich mit dem Geld rechnen?
+en c c|Where is my claim?|I sent in my receipts last month and haven't heard anything since. Could you tell me the status?
+de c c||Gibt es schon Neues zu meiner Rechnung?
+en c m|Outstanding account|Our records show the invoice for patient K. Mensah, sent on 3 April, remains unpaid. Please advise when settlement can be expected.
+de c c C|Seit zehn Wochen nichts|Ich habe das Geld für die Behandlung ausgelegt und warte seit zehn Wochen. Das ist für mich als Studentin eine Menge. Bitte bearbeiten Sie es endlich.
+de i c em C|Wie lange noch|Ich rufe an, ich schreibe, nichts bewegt sich. Meine Rechnung vom Januar ist immer noch offen. Das kann doch nicht wahr sein!
+mx i c ml|Status Anfrage|Hi, wie ist der status of my claim from March?
+@coverage_question
+de c c|Physiotherapie|Mein Arzt hier in Bangkok hat Physiotherapie verordnet. Wird das im Rahmen meines Vertrags TEST-88001 übernommen?
+en c c|Is this covered?|I'm already insured with you and need a filling replaced. Will you pay for it?
+de c c|Impfung vor der Reise|Ich bin bei Ihnen versichert. Zählt eine Tollwutimpfung zu den Leistungen?
+en c c|MRI|The orthopaedist wants me to have an MRI. Do I need your approval first, and will it be reimbursed?
+de c r|Frauenarzt|Unsere Au-pair möchte zur Vorsorge zum Frauenarzt. Ist das abgedeckt?
+en c c||Does my plan include therapy sessions?
+de i c br|Frage nach dem Sturz|Hallo, ich bin am Wochenende beim Wandern auf Madeira gestolpert, nichts Dramatisches, aber das Knie ist dick und der Arzt im Ort sagt, man sollte vielleicht eine Schiene anpassen. Die kostet offenbar nicht wenig. Bevor ich das mache: Würde so etwas bei mir übernommen? Ich habe den Vertrag seit März.
+en i c ns|glasses|do u pay for new glasses mine broke im on care college thanks
+@hospital_cost_approval
+de c c U|Kostenzusage für Operation|Ich liege in Valencia im Krankenhaus und soll morgen am Blinddarm operiert werden. Die Klinik verlangt eine Kostenübernahme von Ihnen. TEST-30303.
+en c c U|Guarantee of payment needed|I've been admitted to hospital in Denver. They are asking for a guarantee from my insurer before continuing treatment. Please contact them urgently.
+de c m U|Anfrage Kostenübernahme|Wir haben Frau Nguyen stationär aufgenommen. Zur Fortsetzung der Behandlung benötigen wir Ihre Kostenzusage. Voraussichtliche Verweildauer fünf Tage.
+en c m U|Admission of your insured|Your policyholder was brought to our emergency department last night. Kindly confirm cover so that we can proceed with the planned procedure.
+de c r U|Mein Sohn im Krankenhaus|Unser Sohn hatte in Peru einen Unfall und liegt in der Klinik. Die wollen Geld sehen, bevor sie operieren. Was müssen wir tun?
+en c c|Planned surgery|My surgeon has scheduled a knee operation for next month. How do I get it approved in advance?
+de i c ns U|schnell bitte|bin in der notaufnahme in kairo die wollen vorkasse bitte sofort melden
+en i c em U|PLEASE HELP|My husband collapsed and is in intensive care. The hospital keeps asking about insurance and I don't understand what they need. Please please contact them.
+tr c c U|Acil hastane|Merhaba, hastaneye yatırıldım, ameliyat için sizden onay istiyorlar. Lütfen hemen dönün.
+es c c U|Hospitalización urgente|Estoy ingresado en un hospital en Quito y piden garantía de pago de mi seguro. Es urgente.
+@reimbursement_dispute
+de c c C|Nur teilweise erstattet|Von meiner Rechnung über 420 Euro wurden nur 210 ausgezahlt, ohne Erklärung. Ich bitte um Begründung und Nachzahlung.
+en c c C|Why was it rejected?|You declined my receipt for the antibiotics. They were prescribed by a doctor. Please look at it again.
+de c c C|Widerspruch|Gegen Ihr Ablehnungsschreiben vom 5. lege ich Widerspruch ein. Die Behandlung war akut und nicht vorhersehbar.
+en c c C|Deduction I don't understand|Your statement shows a deduction of 25 euros on every visit. Nobody told me about that. Can you explain?
+de c r C|Ablehnung für unsere Tochter|Sie haben die Kosten für die Schiene unserer Tochter abgelehnt. Der Kieferorthopäde hält das für falsch, seine Stellungnahme liegt bei.|stellungnahme.pdf
+en c m C|Short payment|The amount received for invoice 4471 is lower than billed. Please explain the reduction or remit the balance.
+de i c em C|Unverschämt|Ich habe jeden Beleg geschickt und Sie zahlen die Hälfte?? Ich will wissen warum, sofort.
+en i c ty C|rejectd|u rejected my bill thats not fair it was emergency
+de i c br C|Zu Ihrem Schreiben|Guten Tag, ich habe lange überlegt, ob ich überhaupt antworte, weil man als Einzelne gegen eine Versicherung ja selten ankommt. Ihr Brief sagt, die Beschwerden hätten schon vor Vertragsbeginn bestanden. Das stimmt so nicht. Ich hatte vor Jahren einmal Rückenschmerzen, die längst weg waren. Was der Arzt in Kyoto behandelt hat, kam beim Kofferheben am Flughafen. Ich möchte, dass der Fall noch einmal angesehen wird.
+mx i c ml C|Abrechnung wrong|Dear team, your Abrechnung is not correct, you forgot the second receipt.
+@trip_cancellation_claim
+de c c|Reise storniert wegen Krankheit|Ich musste unsere Reise nach Kreta wegen einer Lungenentzündung absagen. Das Attest und die Stornorechnung hängen an. Bitte erstatten Sie die Kosten aus der Rücktrittsversicherung.|attest.pdf,storno.pdf
+en c c|Cancelled trip claim|My father died and we had to call off the holiday. The tour operator kept 60 percent. How do I claim that under the cancellation policy?
+de c c|Flug verfallen|Wegen eines Beinbruchs konnte ich nicht fliegen. Die Fluggesellschaft zahlt nichts zurück. Was brauchen Sie von mir?
+en c c||Had to abandon the trip, claim for hotel costs attached.|hotel_invoice.pdf
+de c r|Stornokosten für die ganze Familie|Unser Kind bekam am Abreisetag Windpocken. Wir möchten die Stornokosten für alle vier geltend machen.
+en c c|Job loss before travel|I was made redundant two weeks before departure and cancelled. Is that an accepted reason, and where do I send the papers?
+de i c ty|reise abgesagt|musste reise abesagen krank, wie krieg ich das geld vom reisebüro
+en i c nn|trip stop|I not can go trip because accident. I pay hotel already. You pay me this?
+de i c jo|Storniert|Die Rechnung vom Veranstalter kommt noch. Wir hatten für den 3. gebucht. Am 1. kam meine Mutter ins Krankenhaus. Also nichts mit Urlaub. Die Anzahlung behalten die. Dafür haben wir doch die Versicherung.
+en i c th|Fwd: Cancellation confirmation|Forwarding what the airline sent. I'd like this covered under my trip cancellation insurance.\n\n> Your booking has been cancelled.\n> A fee of 100% of the fare applies.
+@liability_accident
+de c c|Haftpflichtschaden|Ich habe in meiner Gastfamilie aus Versehen den Fernseher umgestoßen. Wie melde ich den Schaden?
+en c c|I damaged someone's property|While cycling in Utrecht I scratched a parked car. The owner has sent me an estimate. Does my liability cover handle this?
+de c r|Unser Au-pair hat etwas beschädigt|Unsere Au-pair hat beim Nachbarn eine Vase zerbrochen. Wir melden das für sie.
+en c c|Accident while skiing|Another skier says I ran into him and wants me to pay his medical costs. I've received a letter from his lawyer.|letter.pdf
+de c c|Unfallmeldung|Ich bin auf dem Weg zur Uni vom Rad gestürzt und habe mir das Handgelenk gebrochen. Bitte nehmen Sie den Unfall auf.
+en c c||I broke a window in my dorm. Who do I tell?
+de i c ty|schadn|hab das handy von nem freund runtergeworfen zahlt ihr das
+en i c em|something terrible happened|I'm shaking while writing this. I left the tap running and the flat below is flooded. The neighbours are shouting at me. What do I do?
+de i c br|Missgeschick beim Kochen|Hallo zusammen, eigentlich wollte ich meinen Mitbewohnern nur zeigen, wie man Käsespätzle macht. Leider habe ich dabei die Pfanne auf die Arbeitsplatte gestellt, und jetzt ist da ein schwarzer Kreis. Der Vermieter war nicht begeistert und will die Platte tauschen lassen. Muss ich das selbst zahlen oder läuft das über Sie?
+mx i c ml|Accident report|Hi, ich hatte einen Unfall with a scooter, nobody badly hurt. How to report?
+@invoice_submission
+de b c 2=por|Rechnung per Mail statt App|Ich komme gerade nicht ins Portal, deshalb schicke ich die Arztrechnung auf diesem Weg. Bitte erstatten.|arztrechnung.pdf
+en b c 2=pol|Receipt and new address|Here is my physiotherapy invoice for reimbursement. I've also moved, please note the new address on the form.|physio.pdf
+de b c 2=pol|IBAN für die Erstattung|Die Erstattung zu meiner Zahnarztrechnung bitte auf mein neues Konto DE00 9090 9090 9090 9090 00.
+en b c|Money back|I'd like the money back for the doctor I saw on Tuesday, the receipt is attached.|receipt.pdf
+de b c|Erstattung|Ich bitte um Erstattung. Beleg vom Kinderarzt liegt bei.|beleg.pdf
+en b c 2=can|Last bill before I leave|I'm ending my policy next month, but first please settle this invoice from the dermatologist.|derm.pdf
+de c c|Apothekenbelege|Aus meinem Urlaub in Marokko reiche ich drei Belege über Medikamente ein.|b1.jpg,b2.jpg,b3.jpg
+en c c|Dental invoice|Attached is the bill for an emergency tooth treatment in Istanbul. I've paid it already.|dentist.pdf
+de i c so|Rechnung Radiologie 12.4., bitte erstatten||radiologie.pdf
+en i c ns|bills|here are all my bills from mexico just send the money to the account you have|scan.pdf
+@claim_status
+de b c 2=pay|Verrechnung?|Haben Sie meine Erstattung mit dem offenen Beitrag verrechnet? Ich warte auf das Geld für die Behandlung.
+en b c|Still nothing back|It's been six weeks since I sent you the papers from the clinic. When will I be paid?
+de c c|Nachgereichte Unterlagen|Sie hatten einen Befund nachgefordert, den habe ich am 2. geschickt. Reicht das, und geht es nun weiter?
+en c r|Our daughter's hospital claim|Could you update us on the claim for our daughter's stay in Boston? The clinic keeps sending us letters.
+de i c fr||Erstattung wo??
+en i c br|checking in|Hi, I know you're busy. I'm doing my monthly budget and there's a gap exactly the size of the specialist visit I sent you at the start of February. Did it get lost somewhere? I can send it again if that helps.
+@coverage_question
+de b c 2=pol|Schwangerschaft|Ich bin versichert und gerade schwanger geworden. Welche Untersuchungen übernehmen Sie?
+en b c 2=adv|Dental on my policy|Policy TEST-55555: is dental covered, or would I need a different product for that?
+de b c|Zahnersatz|Mir ist ein Zahn abgebrochen. Zahlt meine Versicherung eine Krone?
+en b c 2=pol|Cover while visiting home|I'm flying to see my family for three weeks. Am I still covered there if I fall ill?
+zh c c|理赔范围|您好，我已经投保，请问看皮肤科的费用可以报销吗？
+@hospital_cost_approval
+de b m U|Vorabanfrage Rücktransport|Ihr Versicherter ist transportfähig. Wir bitten um Entscheidung zur Verlegung nach Deutschland und um Kostenzusage.
+en b c|Day clinic|The clinic wants your written OK before the procedure on Thursday week.
+de c c|Reha nach OP|Nach der Operation empfiehlt die Klinik eine Anschlussbehandlung. Bitte prüfen Sie die Kostenübernahme vorab.
+en i c ty U|hosptial now|im in hospital in delhi need ur guarentee letter fast
+de i c nn U|Krankenhaus Geld|Mein Freund ist in Krankenhaus. Sie brauchen Papier von Versicherung für Operation. Bitte helfen heute
+@reimbursement_dispute
+de b c C 2=can|Dann kündige ich|Wenn Sie die abgelehnte Rechnung nicht noch einmal prüfen, sehe ich keinen Sinn mehr in diesem Vertrag. Bitte erst die Prüfung.
+en b b C|Client's claim declined|I'm the broker for Mr. Adeyemi. His claim for the hospital stay was refused and we dispute the reasoning. Please review.
+de c c C|Falscher Wechselkurs|Bei meiner Erstattung wurde ein Kurs angesetzt, der deutlich unter dem Tageskurs lag. Bitte korrigieren Sie das.
+en c c C|Missing items|You reimbursed the consultation but not the lab test from the same visit. Why?
+ru c c C|Несогласие с отказом|Здравствуйте, вы отказали в оплате лечения. Прошу пересмотреть решение.
+@trip_cancellation_claim
+de b c 2=can|Reise abgesagt, was nun mit den Kosten|Wir haben die Reise gestrichen. Wir hätten gern das Geld für die Buchung von der Rücktrittsversicherung.
+en b c|Refund of my tickets|I couldn't travel because of appendicitis. I want the ticket price refunded under the cancellation cover.
+de c c|Verspätete Anreise|Wegen eines Todesfalls bin ich erst fünf Tage später angereist. Werden die verfallenen Nächte ersetzt?
+en c r|Claim for my parents' cruise|My parents booked a cruise and my mother has since been diagnosed with something that stops her travelling. How do they file?
+fr c c|Annulation de voyage|Bonjour, j'ai dû annuler mon voyage pour cause de maladie. Comment demander le remboursement des frais ?
+@liability_accident
+de b m|Unfallfragebogen|Anbei der ärztliche Bericht zum Sturz Ihrer Versicherten, den Sie angefordert haben.|bericht.pdf
+en b c 2=can|Before I fly home|I knocked over a motorbike yesterday and the owner wants compensation. I fly home soon and will close my policy, but this needs handling first.

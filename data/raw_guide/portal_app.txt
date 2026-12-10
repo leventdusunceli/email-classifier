@@ -1,0 +1,106 @@
+@password_login
+de c c|Passwort vergessen|Ich habe mein Kennwort für das Kundenportal vergessen und die Zurücksetzen-Funktion schickt nichts. Können Sie helfen?
+en c c|Cannot log in|My password is not accepted on My Care Concept although I just reset it. What can I do?
+de c c|Konto gesperrt|Nach drei Fehlversuchen ist mein Zugang gesperrt. Bitte entsperren Sie ihn.
+en c c||I'm locked out of my account.
+de c b|Anmeldung nicht möglich|Seit gestern komme ich nicht mehr in meinen Partnerzugang für Kunden, die Anmeldedaten werden abgelehnt, privat wie dienstlich. Es geht um mein eigenes Versichertenkonto.
+en c c|Username unknown|When I enter my email address the site says no such user exists, but I definitely registered in spring.
+de c r|Zugang für meine Mutter|Meine Mutter schafft die Anmeldung im Portal nicht, die Seite lädt nach dem Passwort immer wieder neu.
+de i c fr||login geht nicht
+en i c ns|login again|every time i type my password it just spins and spins nothing happens tried phone and laptop
+de i c nn|nicht einloggen|Hallo, ich kann nicht öffnen mein Konto. Passwort ist richtig aber geht nicht. Bitte helfen
+en i c em C|This is ridiculous|Fifth reset link today and still no access. Who built this? Fix it!
+tr c c|Giriş sorunu|Merhaba, müşteri portalına giriş yapamıyorum, şifrem kabul edilmiyor.
+fr c c|Connexion impossible|Bonjour, je ne peux pas me connecter au portail client, mon mot de passe est refusé.
+de b c 2=cla|Login und Rechnung|Ich wollte eine Rechnung hochladen, komme aber gar nicht erst ins Portal. Was stimmt mit meinem Zugang nicht?
+en b c 2=pol|Need in to get my certificate|I can't sign in, so I can't download my insurance confirmation. Please fix the access.
+de b c 2=pay|Rechnungen nicht einsehbar, weil Login scheitert|Ich möchte meine Beitragsrechnungen ansehen, doch die Anmeldung schlägt fehl.
+@two_factor_code
+de c c|Code kommt nicht|Beim Anmelden soll ich einen Bestätigungscode eingeben, der aber nie per SMS ankommt.
+en c c|No verification code|The six digit code never arrives, neither by text nor by email.
+de c c|Neues Handy|Ich habe ein neues Telefon und die Authentifizierungs-App ist leer. Wie richte ich den zweiten Faktor neu ein?
+en c c|Code goes to old number|The security code is being sent to my old German number, which I no longer have. How do I change that without being able to log in?
+de c c||Der Sicherheitscode ist jedes Mal angeblich falsch.
+en c c|Authenticator reset|Please reset two factor authentication on my account, I lost the phone it was linked to.
+de c r|Code für das Konto meines Sohnes|Mein Sohn ist in Neuseeland, der Code geht an seine deutsche Nummer, die ich habe. Er kommt aber auch bei mir nicht an.
+en i c ty|no code|code not comming!!
+de i c ns|code|warte seit 20 min auf den code hab 5 mal neu geschickt nix
+en i c nn|code number|The number for security not come to my phone. I from India number, maybe is problem?
+de i c br|Reisebericht und Problem|Hallo, ich schreibe aus einem Hostel in Chiang Mai, wo das WLAN erstaunlich gut ist. Weniger gut: Meine deutsche SIM-Karte habe ich beim Schnorcheln verloren, und euer Portal will mir unbedingt eine SMS schicken. Gibt es einen anderen Weg an den Code zu kommen, per Mail zum Beispiel?
+en i c mn|2FA|not receiving the OTP\n\nSent from my iPhone
+es c c|Código de verificación|No me llega el código para entrar en el portal.
+de b c 2=pol|Nummer ändern für den Code|Bitte hinterlegen Sie meine neue Handynummer, sonst bekomme ich den Anmeldecode nicht.
+en b c 2=cla|Can't get in to send documents|I want to upload hospital papers but the code step blocks me.
+de b c|Bestätigung fehlt|Ich bekomme keine Bestätigung aufs Handy und komme deshalb nicht weiter.
+en b c|Text message|Your text messages are not reaching me anymore.
+@expired_link
+de c c|Link abgelaufen|Der Aktivierungslink aus Ihrer E-Mail ist laut Seite nicht mehr gültig. Bitte senden Sie einen neuen.
+en c c|Expired registration link|The link to set up my account has expired before I could use it. Please send another one.
+de c c|Passwort-Link ungültig|Der Link zum Zurücksetzen führt auf eine Fehlerseite.
+en c c||That download link is dead, can you resend?
+de c c|Link zum Dokument|Sie hatten mir einen Link zu meinen Unterlagen geschickt, beim Anklicken steht dort, er sei bereits verwendet worden. Ich habe ihn aber nie geöffnet.
+en c r|Invitation link for our au pair|The sign-up link you sent to our au pair no longer works. She was travelling and opened it late.
+de i c ty|link tot|der link geht nich mehr schickt neu
+en i c nn|link finish|The link you send is finish. Please new link
+de i c th|AW: Ihr Zugang|Der Link unten funktioniert nicht.\n\n> Bitte klicken Sie innerhalb von 24 Stunden, um Ihr Konto zu aktivieren.
+en i c ns|link|clicked ur link says page not found tried twice
+de i c fr||Aktivierungslink abgelaufen
+en i c br|sorry to bother|Hi, I was camping with no signal for nine days. I came back to a lovely email from you with a link that apparently was only good for two. Could you send a fresh one? I'll click it straight away this time.
+zh c c|链接失效|您好，激活链接已过期，请重新发送。
+mx i c ml|Link expired|Hello, der Link is expired, bitte send a new one.
+de c c|Bestätigungslink|Der Link zur Bestätigung meiner E-Mail-Adresse meldet "Sitzung abgelaufen".
+en b c 2=pol|Link to my certificate|The link that was supposed to give me my proof of insurance has timed out.
+de b c|Neue Mail bitte|Können Sie mir die E-Mail mit dem Zugang noch einmal schicken? Der alte führt ins Leere.
+@contract_not_visible
+de c c|Vertrag fehlt im Portal|Ich bin angemeldet, aber unter meinen Verträgen steht nichts. Abgeschlossen habe ich vor zwei Wochen.
+en c c|Policy not showing|I can log in but my insurance doesn't appear anywhere in the portal.
+de c c|Alter Vertrag angezeigt|Im Konto sehe ich nur meinen abgelaufenen Vertrag, nicht den neuen.
+en c c||My account shows no contracts at all.
+de c r|Familienvertrag unvollständig angezeigt|Im Portal sehe ich nur mich, meine Kinder fehlen in der Ansicht, obwohl die Police sie nennt.
+en c c|Two accounts?|I seem to have two logins with different email addresses and each shows half of my documents. Can you merge them?
+de c c|Dokumente leer|Der Bereich für Dokumente ist bei mir komplett leer.
+en i c ty|nothing there|logged in but nothing ther where is my insurence
+de i c ns|vertrag weg|gestern war er noch da heute ist mein vertrag verschwunden was ist da los
+en i c nn|not see|In internet page I not see my contract. I pay already. Where is?
+de i c em|Bin ich überhaupt versichert?|Im Portal ist nichts zu sehen und ich habe morgen einen Arzttermin. Ist mein Vertrag verloren gegangen? Bitte schnell!
+tr c c|Sözleşme görünmüyor|Portala giriyorum ama poliçem görünmüyor.
+en i c jo|portal|I signed up before I moved. The confirmation had a number. Now in the portal, nothing. Used the same email. Well, maybe the work one. No, the private one.
+ru c c|Договор не отображается|Здравствуйте, в личном кабинете не виден мой договор.
+de b c 2=pol|Policennummer nicht auffindbar|Das Portal zeigt meinen Vertrag nicht an, daher kann ich keine Bescheinigung herunterladen.
+en b c 2=cla|Claim vanished from the app|The receipt I submitted last week isn't listed anywhere. Did the app lose it? The app says there are no entries.
+@upload_error
+de c c|Upload schlägt fehl|Beim Hochladen eines Dokuments im Portal erscheint immer "Fehler 500". Woran liegt das?
+en c c|Upload error|Every PDF I try to upload is rejected as too large, even a 1 MB file.
+de c c|Foto wird nicht angenommen|Die Rechnungs-App nimmt mein Foto nicht an, das Format sei ungültig. Welche Formate gehen?
+en c c||Upload button does nothing.
+de c c|Hochladen bricht ab|Bei 90 Prozent bricht der Upload meiner Datei jedes Mal ab, auch im anderen Browser.
+en c m|Portal upload for providers|We tried to submit a patient document through your web upload and it fails repeatedly. Is there another channel?
+de c c|HEIC-Dateien|Mein Telefon speichert Bilder als HEIC und Ihre Seite verweigert sie.
+en i c ty|uplod|cant uplod my invoice it says error error
+de i c ns|geht nicht hoch|wollte beleg hochladen app sagt datei kaputt ist sie aber nicht
+en i c ao|screenshot of the error||upload_failed.png
+de i c nn|Foto senden|Die App will mein Foto nicht. Ich mache viele Mal. Was ist Problem?
+en i c br|app trouble|Hello, quick background: I have been collecting receipts in a shoebox since September like a responsible adult and today was the day to send them all. Your app took the first one, thought about the second for a very long time and then closed itself. It has done that four times now. The receipts are back in the shoebox.
+de b c 2=cla|Rechnung lässt sich nicht hochladen|Was mache ich falsch? Die App akzeptiert meine Arztrechnung nicht, es kommt eine Fehlermeldung. Bitte beheben.
+en b c 2=cla|The app won't take my bill|It says invalid document every time I try to add the doctor's invoice. What's wrong with the app?
+mx i c ml|Upload Problem|Hi, der upload does not work, I get a white screen.
+de b c|Anhang|Das Formular im Portal schluckt meinen Anhang nicht.
+en b c 2=pol|Cannot upload enrolment letter|I need to send my enrolment letter for the extension but the upload fails.
+@app_bug
+de c c|App stürzt ab|Die RechnungsApp schließt sich seit dem letzten Update sofort nach dem Start.
+en c c|App keeps crashing|Since the update your app crashes when I open the invoices tab.
+de c c|Falsche Sprache|Die App wird nur noch auf Englisch angezeigt und lässt sich nicht umstellen.
+en c c|Insurance number rejected|The app keeps saying my insurance number is invalid, although it's copied from the policy.
+de c c||Der Absenden-Knopf in der App ist ausgegraut.
+en c c|Website error|The portal shows a blank page after login on Safari.
+de c c|Falsche Beträge in der App|In der App steht bei allen Vorgängen 0,00 Euro. Das sieht nach einem Anzeigefehler aus.
+en i c ty|app bug|app frezes every time
+de i c ns|app|die app ist seit update total kaputt nix geht mehr macht das heil
+en i c em C|Useless app|Your app is useless. It crashes, loses what I typed and logs me out. I've had it.
+de i c br|Rückmeldung zur App|Guten Tag, grundsätzlich finde ich es praktisch, Belege vom Telefon aus schicken zu können. Seit etwa einer Woche aber passiert Folgendes: Ich öffne die Anwendung, sehe kurz das Logo, dann wird der Bildschirm grau und bleibt so. Neu installiert habe ich schon, das Gerät neu gestartet auch. Das Telefon ist drei Jahre alt und sonst unauffällig.
+en i c nn|program not work|The program on my phone not work. Only white. Please repair
+es c c|Error en la aplicación|La aplicación se cierra sola al abrirla.
+fr c c|Bug application|L'application plante dès l'ouverture depuis hier.
+zh c c|应用闪退|您好，你们的手机应用一打开就闪退。
+de b c 2=cla|App-Fehler bei Einreichung|Beim Antippen von "Einreichen" friert die App ein, meine Belege bleiben im Entwurf.
+en b c 2=pol|Cannot edit address in app|The app crashes whenever I try to save a new address.

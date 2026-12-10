@@ -1,0 +1,21 @@
+[project]
+name = "email-categorizer"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "gradio<6",
+    "numpy<2",
+    "pandas>=2.3.3",
+    "scikit-learn>=1.9.1",
+    "torch==2.2.2",
+    "transformers>=4.57,<5",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "pytest>=9.2.0",
+]

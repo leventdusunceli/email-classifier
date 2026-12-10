@@ -1,0 +1,89 @@
+id,label,register,text
+ood-01,claims_benefits,whatsapp,"hey, kurze frage 🙏 hab gestern in Lissabon den Fuß verknackst, waren beim Arzt, 85€ cash gezahlt. Quittung hab ich als Foto. wohin schick ich das?? lg"
+ood-02,claims_benefits,forwarded,"---------- Weitergeleitete Nachricht ----------
+Von: Rechnungswesen Klinik <abrechnung@klinik.example>
+Betreff: Rechnung 88231
+
+Sehr geehrter Patient, anbei die Rechnung für Ihren Aufenthalt (3 Nächte) über insgesamt EUR 2.310,00. Zahlbar innerhalb von 14 Tagen.
+
+Sven schreibt: Hi Team, kann ich das hier bei meiner Auslandsversicherung einreichen? Bitte um Info, wie das geht."
+ood-03,claims_benefits,legal,"Sehr geehrte Damen und Herren,
+
+in der oben bezeichneten Angelegenheit zeige ich an, dass ich Herrn M. anwaltlich vertrete. Mein Mandant erlitt am 3. Mai in Barcelona einen Verkehrsunfall mit Personenschaden. Ich fordere Sie auf, die entstandenen Heilbehandlungskosten in Höhe von 4.120,00 EUR binnen 14 Tagen zu regulieren. Die Belege füge ich bei.
+
+Mit vorzüglicher Hochachtung
+RA Dr. Peters"
+ood-04,claims_benefits,bullets,"Claim submission
+- Date of incident: 14/02
+- Place: Chiang Mai
+- Type: scooter accident
+- Costs: 640 EUR
+- Docs: invoice, report, passport copy
+- Policy: see attachment
+Pls confirm receipt"
+ood-05,claims_benefits,mixed-language,"Merhaba, Antalya'da hastaneye gittim, fatura 120 euro. Bunu nasıl gönderebilirim? Danke / thanks"
+ood-06,payment_dunning,all-caps,ICH HABE DIE RECHNUNG SCHON BEZAHLT!!! WARUM KOMMT NOCH EINE MAHNUNG??? ÜBERWEISUNG VOM 3.4. BELEG ANBEI. BITTE SOFORT KLÄREN
+ood-07,payment_dunning,fax-ocr,"Betr.: Beitr.rechng. Nr 4471 / Zahlg. ausstehnd
+Sehr geehrt Damen u. Herren, lt. Ihrem Schr. v. 12.3. soll d. Beitrag v. 129,- EUR nicht eingeg. sein. Ü-Beleg liegt b. Bitte Eingang prüf. u. Mahnung zurückz."
+ood-08,payment_dunning,whatsapp,"Moin, bei mir hat die Bank die Abbuchung von euch zurückgeschickt, keine Ahnung warum, Konto ist gedeckt. Könnt ihr nochmal versuchen? Danke dir 👍"
+ood-09,payment_dunning,quoted-reply,"> Von: Service <service@versicherung.example>
+> Betreff: Zahlungserinnerung
+> Ihr Beitrag in Höhe von 312,00 EUR ist noch offen.
+
+Hab ich doch schon überwiesen. Siehe Anhang. Was soll der Mist?"
+ood-10,payment_dunning,informal-en,Quick one: can i split the yearly fee into 2 payments? my scholarship money only comes in october. cheers
+ood-11,advice_application,institutional,"Sehr geehrtes Team, wir sind die Kommunikationsabteilung einer Stiftung und planen ein internationales Stipendienprogramm für 40 Stipendiatinnen und Stipendiaten aus 12 Ländern (Aufenthalt 10 Monate in Deutschland). Wir bitten um ein Angebot für eine Gruppenversicherung inklusive Leistungsübersicht."
+ood-12,advice_application,whatsapp,"Hallo, mal ne Frage: wenn ich 3 Monate in Thailand bin, was würde die Versicherung ca. kosten? Bin 22, gesund. Danke!"
+ood-13,advice_application,bullets,"Anfrage:
+- Personen: 1 Erwachsene, 1 Kind (6)
+- Ziel: Mexiko
+- Dauer: 5 Wochen
+- Abflug: 12.07.
+- Fragen: Preis? Selbstbeteiligung? Kind inklusive?"
+ood-14,advice_application,mixed-language,"Hola, soy estudiante de Chile y voy a estudiar en Heidelberg. Quisiera saber qué seguro necesito y cuánto cuesta por semestre. Gracias. (sorry für mein Deutsch)"
+ood-15,advice_application,rambling,"Also ich hab da eine etwas komplizierte Situation. Ich arbeite remote für eine Firma in Kanada, wohne aber abwechselnd in Berlin und Lissabon und fliege alle paar Wochen für Meetings nach Toronto. Brauche ich dafür irgendwas Besonderes? Gibt es Tarife für Leute, die ständig unterwegs sind?"
+ood-16,cancellation_refund,legal,"Einschreiben vorab per E-Mail
+
+Betr.: Kündigung des Versicherungsvertrags Nr. CC-123456
+
+Hiermit kündige ich den oben genannten Vertrag fristgerecht zum nächstmöglichen Zeitpunkt. Ich bitte um schriftliche Bestätigung des Vertragsendes.
+
+Mit freundlichen Grüßen"
+ood-17,policy_service,whatsapp,"hey, mein flug nach tokio ist umgebucht, jetzt 5.10. statt 28.9. kannst du das beim versicherungsbeginn ändern? danke!!"
+ood-18,policy_service,quoted-reply,"Re: Re: Contract 5589
+
+> Please confirm your new address.
+
+Sure: Flat 3, 22 Elm Street, Leeds LS1 4AB. Also I would like to change the surname on the policy to Hartley, name change after marriage."
+ood-19,cancellation_refund,all-caps,VISUM ABGELEHNT! VERTRAG STORNIEREN! KEIN ANTRITT DER REISE. BESTÄTIGUNG BITTE!
+ood-20,policy_service,bureaucratic,"Betreff: Antrag auf Ausstellung einer Bescheinigung
+
+Sehr geehrte Damen und Herren, zur Vorlage bei der zuständigen Ausländerbehörde benötige ich eine Bescheinigung über den Bestand meines Krankenversicherungsschutzes für den Zeitraum 01.10. bis 31.03. Die Vertragsnummer finden Sie im Anhang."
+ood-21,policy_service,whatsapp,kannst du mir bitte nochmal die police als pdf schicken? hab mein handy verloren 😅 bräuchte die fürs visum
+ood-22,policy_service,informal-en,"Need proof of insurance in english for the embassy. Appointment tomorrow 9am. Name as in passport: Daniela Ruiz. Please send as pdf, thx"
+ood-23,policy_service,forwarded,"Weitergeleitet: Aufforderung der Uni
+
+'Please submit proof of health insurance by 15 Oct or your enrollment will be cancelled.'
+
+Könnt ihr mir dafür die Bestätigung ausstellen?"
+ood-24,claims_benefits,legal,"Sehr geehrte Damen und Herren, hiermit lege ich Beschwerde ein wegen der unzumutbar langen Bearbeitungsdauer meines Falls (Eingang 2. Februar, bis heute keine Entscheidung). Ich behalte mir vor, die zuständige Aufsichtsbehörde einzuschalten."
+ood-25,other,whatsapp,"ehrlich jetzt, 3 mal angerufen, 3 mal in der warteschleife gelandet und dann aufgelegt. wie soll man so was nennen? Service?? 🙄"
+ood-26,claims_benefits,informal-en,"Terrible experience. Your claim rejection letter doesn't say why, your hotline is closed when I'm awake (I live in Tokyo), and nobody replies to email. 1 star."
+ood-27,claims_benefits,all-caps,SO EIN SCHLECHTER SERVICE!! IHR ANTWORTET NIE AUF MAILS. ICH WARTE SEIT 6 WOCHEN AUF MEINE ERSTATTUNG.
+ood-28,spam,marketing,🔥🔥 EXCLUSIVE OFFER 🔥🔥 Buy 1 get 2 free!!! Premium sunglasses from 9.99 EUR. Click here: http://shop-bargain.example Unsubscribe: reply STOP
+ood-29,spam,scam-letter,"Dear Beneficiary,
+
+I am Barrister Johnson from a law firm in Lagos. A client of mine died without next of kin and left USD 8.5 million. I propose that you act as next of kin. 40% of the funds will be yours. Please reply with your full name and phone number urgently and confidentially."
+ood-30,spam,fake-renewal,Ihre Domain läuft ab! Verlängern Sie jetzt für nur 89 USD: http://domain-renewal-now.example Ihre Domain wird sonst am 15.12. gelöscht.
+ood-31,portal_app,chat,"yo your app wont let me in?? tried like 10x, the code thingy never shows up 😤"
+ood-32,portal_app,all-caps,PORTAL GEHT NICHT. NACH LOGIN NUR WEISSE SEITE. SEIT MONTAG!!
+ood-33,portal_app,fax-ocr,Betr.: Kundenp0rtal / Zugang gesp3rrt. Bitte entsperr. d. Zugangs. Mfg
+ood-34,partner_broker,bureaucratic,Unter Bezugnahme auf die zwischen unseren Häusern bestehende Vermittlungsabrede bitten wir um Übersendung der Abrechnung der uns zustehenden Vergütung für das abgelaufene Quartal.
+ood-35,partner_broker,chat,"hey! we place au pairs and wanna offer your insurance to our families, who do we talk to? 🙂"
+ood-36,partner_broker,bullets,"- Maklerbüro, 3 Mitarbeiter
+- brauchen Partnerzugang
+- 200 Flyer
+- Ansprechpartner?"
+ood-37,other,mixed-language,"Hello, ich suche Nebenjob bei euch, any open positions? CV kann ich send"
+ood-38,other,forwarded,"FW: Abwesenheit
+> Ich bin derzeit nicht erreichbar und lese keine E-Mails."
