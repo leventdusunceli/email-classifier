@@ -2,7 +2,7 @@ import html
 
 import gradio as gr
 
-from classifiers import CLASSIFIERS
+from classifiers.registry import CLASSIFIERS
 from common import CATEGORIES
 
 EXAMPLES = [

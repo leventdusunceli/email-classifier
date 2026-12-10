@@ -1,7 +1,5 @@
 """All classifiers share one signature, predict(text) -> (label, confidence). Models load on first use."""
-import baseline
-import bert
-import qwen
+from classifiers import baseline, bert, qwen
 
 CLASSIFIERS = {
     "TF-IDF + LogReg": baseline.predict,

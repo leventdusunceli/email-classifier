@@ -20,7 +20,7 @@ REPORT = "results/results.md"
 
 
 def run():
-    from classifiers import CLASSIFIERS
+    from classifiers.registry import CLASSIFIERS
 
     data = pd.concat([load_split()[1].assign(split="test"), pd.read_csv("data/ood.csv").assign(split="ood")])
     rows = []

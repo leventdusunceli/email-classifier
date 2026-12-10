@@ -2,7 +2,7 @@
 
 The model never writes free text: it reads the prompt once and we compare the scores of one
 answer token per category, so every reply is a valid category and comes with a confidence.
-Run `uv run python qwen.py` to compare the prompt styles on a sample of the training set.
+Run `uv run python -m classifiers.qwen` to compare the prompt styles on a sample of the training set.
 """
 import functools
 

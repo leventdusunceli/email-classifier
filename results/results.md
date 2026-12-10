@@ -38,22 +38,6 @@ DistilBERT (fine-tuned) minus TF-IDF + LogReg on the same emails: +0.050 accurac
 | single topic | 0.645 | 0.719 | 0.418 |
 | two topics / boundary | 0.722 | 0.611 | 0.352 |
 
-## Routing: what a confidence threshold buys
-
-| model | threshold | auto-routed | accuracy of auto-routed |
-| --- | --- | --- | --- |
-| TF-IDF + LogReg | 0.4 | 70% | 0.788 |
-| TF-IDF + LogReg | 0.6 | 45% | 0.885 |
-| TF-IDF + LogReg | 0.8 | 24% | 0.980 |
-| DistilBERT (fine-tuned) | 0.4 | 97% | 0.709 |
-| DistilBERT (fine-tuned) | 0.6 | 83% | 0.756 |
-| DistilBERT (fine-tuned) | 0.8 | 67% | 0.823 |
-| Qwen2.5-0.5B (prompted) | 0.4 | 84% | 0.456 |
-| Qwen2.5-0.5B (prompted) | 0.6 | 43% | 0.589 |
-| Qwen2.5-0.5B (prompted) | 0.8 | 16% | 0.681 |
-| TF-IDF and DistilBERT agree | 0.0 | 61% | 0.887 |
-| TF-IDF and DistilBERT agree | 0.6 | 58% | 0.901 |
-
 ## Confusion matrices (test; rows = truth, columns = prediction, first three letters)
 
 ### TF-IDF + LogReg

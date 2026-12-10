@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Email categorizer</title>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 720px; margin: 32px auto; padding: 0 16px; }
+  textarea { box-sizing: border-box; width: 100%; font: inherit; padding: 8px; }
+  button { font: inherit; padding: 6px 12px; margin: 4px 4px 4px 0; cursor: pointer; }
+  .note { border-left: 4px solid #d97706; padding: 4px 12px; font-size: .9em; }
+  .card { border: 1px solid #ccc; border-radius: 8px; padding: 12px; margin-top: 12px; }
+  .pred { font-size: 1.4em; font-weight: 600; margin: 8px 0; }
+  .chip { display: inline-block; margin: 2px; padding: 2px 8px; border: 1px solid #ccc; border-radius: 12px; color: #666; }
+  .chip.on { background: #2563eb; border-color: #2563eb; color: #fff; }
+</style>
+
+<h1>Email categorizer</h1>
+<p>Demo trained on synthetic insurance emails. It runs in your browser: your text is never sent anywhere.</p>
+<p class="note">DistilBERT and Qwen are compressed so they can run in a browser, so their results and accuracy
+  may differ from the figures in the repository.</p>
+
+<label for="text">Email text</label>
+<textarea id="text" rows="8" maxlength="5000"></textarea>
+<button id="classify" disabled>Classify</button>
+<div id="cards"></div>
+
+<h2>Examples</h2>
+<div id="examples"></div>
+
+<h2>Categories</h2>
+<ul id="categories"></ul>
+
+<p><small><a href="https://github.com/leventdusunceli/email-classifier">Code, evaluation and results</a></small></p>
+
+<script type="module">
+  import { predict } from "./predict.js";
+
+  const CLASSIFIERS = [
+    { name: "TF-IDF + LogReg", load: async (model) => (text) => predict(model, text) },
+    { name: "DistilBERT (fine-tuned)", size: "140 MB", loader: "loadDistilbert" },
+    { name: "Qwen2.5-0.5B (prompted)", size: "520 MB", loader: "loadQwen" },
+  ];
+  const EXAMPLES = [
+    "Hallo, gestern hat ein Sturm unser Garagendach beschädigt. Wie melde ich den Schaden an?",
+    "Hi, my premium went up this month. Can you explain why?",
+    "Ich beschwere mich: Meine Erstattung wartet seit drei Monaten und niemand antwortet!",
+  ];
+  const $ = (id) => document.getElementById(id);
+  const model = await (await fetch("model.json")).json();
+  const names = Object.keys(model.categories);
+
+  $("categories").innerHTML = Object.entries(model.categories)
+    .map(([name, meaning]) => `<li><b>${name}</b>: ${meaning}</li>`).join("");
+
+  // One run at a time: the browser model sessions cannot be used in parallel.
+  let queue = Promise.resolve();
+  function run(c) {
+    const text = $("text").value.trim();
+    if (!c.predict) return;
+    if (!text) return (c.output.textContent = "Paste an email first.");
+    c.output.textContent = "Classifying…";
+    queue = queue.then(async () => {
+      const [label, confidence] = await c.predict(text);
+      const chips = names.map((n) => `<span class="chip${n === label ? " on" : ""}">${n}</span>`).join("");
+      c.output.innerHTML = `<div class="pred">${label} <small>${Math.round(confidence * 100)}%</small></div>${chips}`;
+    }).catch((error) => (c.output.textContent = `Failed: ${error.message}`));
+  }
+
+  async function load(c) {
+    if (c.button) c.button.disabled = true;
+    try {
+      // The neural library is only fetched when someone asks for one of these models.
+      const loader = c.load ?? (await import("./neural.js"))[c.loader];
+      c.predict = await loader(model, (p) => {
+        if (p.status === "progress") c.output.textContent = `Downloading ${p.file}: ${Math.round(p.progress)}%`;
+      });
+      c.button?.remove();
+      c.output.textContent = "";
+      if ($("text").value.trim()) run(c);
+    } catch (error) {
+      c.output.textContent = `Could not load: ${error.message}`;
+      if (c.button) c.button.disabled = false;
+    }
+  }
+
+  for (const c of CLASSIFIERS) {
+    const card = document.createElement("div");
+    card.className = "card";
+    card.innerHTML = `<b>${c.name}</b> <div aria-live="polite"></div>`;
+    c.output = card.lastElementChild;
+    $("cards").append(card);
+    if (c.size) {
+      c.button = document.createElement("button");
+      c.button.textContent = `Load (${c.size} download)`;
+      c.button.onclick = () => load(c);
+      card.append(c.button);
+    } else await load(c);
+  }
+
+  const classify = () => CLASSIFIERS.forEach(run);
+  $("classify").onclick = classify;
+  $("classify").disabled = false;
+  for (const example of EXAMPLES) {
+    const button = document.createElement("button");
+    button.textContent = example;
+    button.onclick = () => { $("text").value = example; classify(); };
+    $("examples").append(button);
+  }
+</script>

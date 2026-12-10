@@ -13,18 +13,6 @@ CATEGORIES = {
     "spam": "unsolicited or fraudulent mass mail",
 }
 
-TEAM_FOR = {
-    "advice_application": "sales",
-    "policy_service": "service",
-    "cancellation_refund": "contracts",
-    "payment_dunning": "accounting",
-    "claims_benefits": "claims",
-    "portal_app": "it_support",
-    "partner_broker": "partner_management",
-    "other": "manual_review",
-    "spam": "discard",
-}
-
 def load_split(path="data/emails.csv"):
     "Fixed test seed so that every classifier can be scored on the same test emails"
     df = pd.read_csv(path, keep_default_na=False)
