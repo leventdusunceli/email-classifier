@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-Mail-Klassifikator: Projektvorstellung</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e1b1f;--panel:#142529;--line:#2c464c;--text:#eef3ee;--muted:#9dbab7;--accent:#ffb02e;
+  --stage-bg:#000;--slide-bg:var(--bg);--sans:'Bricolage Grotesque',system-ui,sans-serif;--mono:'JetBrains Mono',Menlo,monospace}
+*{margin:0;padding:0;box-sizing:border-box}
+/* ===========================================
+   FIXED 16:9 STAGE: MANDATORY BASE STYLES
+   Include this ENTIRE file in every presentation.
+   Slides are authored at 1920×1080 and scaled as a whole.
+   =========================================== */
+
+/* 1. Lock the browser viewport */
+html,
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    overflow: hidden;
+    background: var(--stage-bg, #000);
+}
+
+/* 2. Full-window deck viewport */
+.deck-viewport {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    background: var(--stage-bg, #000);
+}
+
+/* 3. Fixed 16:9 design canvas.
+   JavaScript sets transform: translate(...) scale(...). */
+.deck-stage {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+    transform-origin: 0 0;
+    background: var(--slide-bg, #fff);
+}
+
+/* 4. Slides stack inside the fixed stage.
+   Content must be laid out at 1920×1080, not reflowed per device. */
+.slide {
+    position: absolute;
+    inset: 0;
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+    display: block;
+    visibility: hidden;
+    opacity: 0;
+    pointer-events: none;
+    background: var(--slide-bg, #fff);
+}
+
+.slide.active,
+.slide.visible {
+    visibility: visible;
+    opacity: 1;
+    pointer-events: auto;
+    z-index: 1;
+}
+
+/* 5. Keep media inside authored slide bounds */
+img,
+video,
+canvas,
+svg {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+/* 6. Presentation chrome stays outside the slide design system */
+.deck-controls {
+    position: fixed;
+    left: 50%;
+    bottom: 22px;
+    transform: translateX(-50%);
+    z-index: 1000;
+}
+
+/* 7. Print one fixed-size slide per page */
+@media print {
+    html,
+    body {
+        width: 1920px;
+        height: auto;
+        overflow: visible;
+        background: #fff;
+    }
+
+    .deck-viewport {
+        position: static;
+        overflow: visible;
+        background: #fff;
+    }
+
+    .deck-stage {
+        position: static;
+        width: auto;
+        height: auto;
+        transform: none !important;
+        background: none;
+    }
+
+    .slide {
+        position: relative;
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        pointer-events: auto !important;
+        width: 1920px;
+        height: 1080px;
+        break-after: page;
+        page-break-after: always;
+    }
+
+    .slide:last-child {
+        break-after: auto;
+        page-break-after: auto;
+    }
+
+    .deck-controls {
+        display: none !important;
+    }
+}
+
+/* 8. Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.2s !important;
+    }
+}
+
+.slide{color:var(--text);font-family:var(--sans)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .5s,transform .5s cubic-bezier(.16,1,.3,1)}
+.slide.visible .reveal{opacity:1;transform:none}
+.label{position:absolute;left:100px;top:44px;font:24px var(--mono);color:var(--muted)}
+.page{position:absolute;right:100px;top:44px;font:24px var(--mono);color:var(--muted)}
+h1{position:absolute;left:100px;top:230px;font-size:128px;line-height:1.02;letter-spacing:-.025em}
+em{font-style:normal;color:var(--accent)}
+h2{position:absolute;left:100px;top:100px;font-size:72px;letter-spacing:-.015em;white-space:nowrap}
+h2.small{font-size:52px;top:88px} h2.small em{font:28px var(--mono);margin-left:24px;color:var(--muted)}
+.lead{position:absolute;left:100px;top:720px;width:800px;font-size:40px;line-height:1.35;color:var(--muted)}
+.author{position:absolute;left:100px;bottom:80px;font:32px var(--mono)}
+.note{position:absolute;left:100px;bottom:70px;font-size:28px;color:var(--muted)}
+.grid3{position:absolute;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.titlebins{right:100px;top:240px;width:800px}
+.titlebins .bin{height:190px;display:flex}
+.titlebins b{flex:1;display:flex;align-items:flex-end;border:2px solid var(--line);border-radius:6px;padding:16px;font:400 22px var(--mono);color:var(--muted)}
+.titlebins b.on{background:var(--accent);border-color:var(--accent);color:var(--bg);font-weight:600}
+.cats{left:100px;right:100px;top:240px}
+.cats .bin{position:relative;height:220px;border:2px solid var(--line);border-radius:8px;padding:28px}
+.cats strong{display:block;font-size:40px} .cats span{display:block;font-size:28px;color:var(--muted);margin-top:8px}
+.cats code{position:absolute;left:28px;bottom:24px;font:22px var(--mono);color:var(--muted)}
+.cats u{position:absolute;right:28px;bottom:14px;text-decoration:none;font:600 44px var(--mono);color:var(--accent)}
+.guide{position:absolute;left:100px;bottom:52px;font:30px var(--mono);color:var(--accent)}
+.mails{position:absolute;left:100px;top:350px;width:820px;display:grid;gap:22px}
+.mail{background:var(--panel);border-left:6px solid var(--line);padding:26px 32px;font-size:32px}
+.arrow{position:absolute;left:990px;top:500px;font-size:120px;color:var(--accent)}
+.question{position:absolute;left:1200px;top:380px;width:620px;height:380px;border:3px dashed var(--accent);border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:84px;font-weight:700}
+.question small{font-size:40px;font-weight:500;color:var(--muted)}
+.flow{position:absolute;left:100px;right:100px;top:250px;display:flex;align-items:stretch;justify-content:space-between}
+.flow i{font-style:normal;font-size:64px;color:var(--accent);align-self:center}
+.step{width:500px;border:2px solid var(--line);border-radius:8px;padding:36px}
+.step b{display:block;font-size:56px;margin-bottom:14px} .step span{font-size:28px;line-height:1.4;color:var(--muted)}
+.langs{position:absolute;left:100px;right:100px;top:580px;display:flex;gap:6px;height:84px;font:600 28px var(--mono);color:var(--bg)}
+.langs div{display:flex;align-items:center;padding-left:24px;background:var(--accent)}
+.langs div+div{background:#8fd0c6} .langs div+div+div{background:var(--line)}
+.langnote{position:absolute;right:100px;top:680px;font-size:26px;color:var(--muted)}
+.tagtitle{position:absolute;left:100px;top:752px;font-size:34px;font-weight:700}
+.tags{position:absolute;left:100px;right:100px;top:818px;display:flex;flex-wrap:wrap;gap:16px}
+.tags span{border:2px solid var(--line);border-radius:40px;padding:12px 28px;font-size:28px}
+.three{position:absolute;left:100px;right:100px;top:310px;display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+.card{height:600px;background:var(--panel);border-radius:10px;padding:48px;position:relative}
+.card u{text-decoration:none;font:600 34px var(--mono);color:var(--accent)}
+.card h3{font-size:50px;margin:36px 0 18px} .card p{font-size:34px;line-height:1.35;color:var(--muted)}
+.card span{position:absolute;left:48px;bottom:120px;border:2px solid var(--accent);border-radius:40px;padding:8px 24px;font:26px var(--mono);color:var(--accent)}
+.card em{position:absolute;left:48px;bottom:52px;color:var(--text);font-size:32px}
+.wires{position:absolute;inset:0;fill:none;stroke:var(--accent);stroke-width:3}
+.box{position:absolute;background:var(--panel);border:2px solid var(--line);border-radius:8px;padding:22px 26px}
+.box b{display:block;font:600 32px var(--mono);margin-bottom:8px} .box span{font-size:26px;line-height:1.5;color:var(--muted)}
+.box.main{border-color:var(--accent);padding:30px} .box.main span{font:30px/1.7 var(--mono);color:var(--text)}
+.signature{position:absolute;left:100px;right:100px;top:800px;text-align:center;font:600 52px var(--mono);color:var(--accent)}
+.code{position:absolute;left:100px;right:100px;top:176px}
+.row{display:flex;height:calc(var(--fs)*1.46);align-items:center}
+.codeslide .row code{width:1230px;flex:none;white-space:pre;font:var(--fs) var(--mono)}
+.row span{flex:1;font-size:min(var(--fs),23px);color:var(--muted);white-space:nowrap}
+.row.noted{background:rgba(255,176,46,.13)}
+.row.noted span{border-left:3px solid var(--accent);padding-left:16px;line-height:1.2}
+code i{font-style:normal} i.s{color:#9fdcb0} i.k{color:#ff8f6b} i.n{color:var(--accent)} i.d{color:#8fd0f0}
+.spec{position:absolute;left:100px;right:100px;bottom:36px;padding:16px 24px;background:var(--panel);border-radius:8px;font-size:24px}
+.spec b{color:var(--accent)}
+.pipe{position:absolute;left:100px;right:100px;bottom:130px;display:flex;justify-content:space-between;align-items:center}
+.pipe b{border:2px solid var(--line);border-radius:8px;padding:28px 36px;font-size:34px}
+.pipe b.on{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.pipe i{font-style:normal;font-size:48px;color:var(--accent)}
+.bars{position:absolute;left:100px;right:100px;top:270px;display:grid;gap:80px}
+.bar{display:flex;align-items:center;height:130px}
+.bar>b{width:380px;font-size:40px}
+.track{position:relative;width:1060px;height:100%}
+.fill{height:100%;background:var(--line);border-radius:0 8px 8px 0} .fill.best{background:var(--accent)}
+.track i{position:absolute;top:63px;height:4px;background:var(--text)}
+.track strong{position:absolute;top:36px;font:600 44px var(--mono)}
+.bar>span{flex:1;text-align:right;font:26px/1.6 var(--mono);color:var(--muted)}
+.heat{position:absolute;left:100px;top:220px;width:1220px;display:grid;gap:6px}
+.hrow{display:grid;grid-template-columns:470px repeat(3,1fr);gap:6px;height:72px}
+.hrow b{display:flex;justify-content:space-between;align-items:center;padding-right:24px;font-size:32px;font-weight:500}
+.hrow small{font:22px var(--mono);color:var(--muted)}
+.hrow span{display:flex;align-items:center;justify-content:center;border-radius:4px;font:600 32px var(--mono);border:1px solid var(--line)}
+.hrow.head{height:56px} .hrow.head span{font-size:24px;border:0;color:var(--muted)}
+.side{position:absolute;left:1390px;right:100px;top:300px;display:grid;gap:56px;font-size:34px;line-height:1.4;color:var(--muted)}
+.side b{color:var(--text)}
+.tiles{position:absolute;left:100px;right:100px;top:240px;display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.tile{height:285px;background:var(--panel);border-radius:10px;padding:34px 40px}
+.tile strong{display:block;font:600 72px var(--mono);color:var(--accent)}
+.tile b{display:block;font-size:34px;margin:10px 0 6px} .tile p{font-size:28px;line-height:1.35;color:var(--muted)}
+.verdict{position:absolute;left:100px;right:100px;bottom:60px;font-size:34px;line-height:1.4;border-left:6px solid var(--accent);padding-left:28px}
+.steps{position:absolute;left:100px;right:100px;top:310px;list-style:none}
+.steps li{display:flex;align-items:center;height:140px;border-bottom:2px solid var(--line)}
+.steps u{width:100px;text-decoration:none;font:600 44px var(--mono);color:var(--accent)}
+.steps b{width:620px;font-size:42px} .steps span{flex:1;font-size:30px;color:var(--muted)}
+h1.demo{top:170px}
+.url{position:absolute;left:100px;top:390px;font:600 58px var(--mono);color:var(--accent);text-decoration:none}
+.url+.lead{top:500px;width:1500px}
+.repo{position:absolute;left:100px;top:600px;font:32px var(--mono);color:var(--muted)}
+.thanks{position:absolute;left:100px;bottom:110px;font-size:96px;font-weight:700}
+.progress{position:fixed;left:0;bottom:0;height:4px;background:var(--accent);z-index:100;transition:width .3s}
+.panel{position:fixed;left:0;right:0;bottom:0;height:42%;overflow:auto;z-index:200;padding:16px 22px 28px;background:#fff;color:#111;font:17px/1.5 system-ui,sans-serif}
+.panel header,.panel footer{font-size:13px;color:#666}
+.panel b{display:block;color:#b35c00;margin:8px 0}
+.panel p{margin-bottom:12px}
+.panel aside{font-size:15px;border-left:4px solid #b35c00;padding-left:12px;margin-bottom:12px}
+.editing [contenteditable]{outline:2px dashed var(--accent);outline-offset:4px}
+</style>
+</head>
+<body>
+<div class="deck-viewport"><main class="deck-stage" id="deckStage">
+<!-- === 1: Projektvorstellung === -->
+<section class="slide title"><span class="label">Projektvorstellung</span><span class="page">1 / 17</span>
+<h1 class="reveal">Welches<br>Fach für<br><em>diese E&#8209;Mail?</em></h1>
+<p class="lead reveal">Drei Klassifikatoren für Versicherungsanfragen im Vergleich</p>
+<p class="author reveal">Levent Düşünceli</p>
+<div class="grid3 titlebins"><div class="bin reveal" style="transition-delay:0.00s"><b class="">Beratung & Antrag</b></div><div class="bin reveal" style="transition-delay:0.05s"><b class="">Vertragsservice</b></div><div class="bin reveal" style="transition-delay:0.10s"><b class="">Kündigung & Erstattung</b></div><div class="bin reveal" style="transition-delay:0.15s"><b class="">Zahlung & Mahnung</b></div><div class="bin reveal" style="transition-delay:0.20s"><b class="on">Leistungsfall</b></div><div class="bin reveal" style="transition-delay:0.25s"><b class="">Portal & App</b></div><div class="bin reveal" style="transition-delay:0.30s"><b class="">Vertriebspartner</b></div><div class="bin reveal" style="transition-delay:0.35s"><b class="">Sonstiges</b></div><div class="bin reveal" style="transition-delay:0.40s"><b class="">Spam</b></div></div></section>
+<!-- === 2: Problem === -->
+<section class="slide "><span class="label">Problem</span><span class="page">2 / 17</span>
+<h2 class="reveal">Jede E&#8209;Mail gehört ins richtige Fach</h2>
+<div class="mails"><div class="mail reveal">Anbei die Rechnung vom Zahnarzt.</div><div class="mail reveal">Can I extend my insurance?</div><div class="mail reveal">Trotz Zahlung habe ich eine Mahnung bekommen!</div><div class="mail reveal">Congratulations, you won a phone!</div></div>
+<div class="arrow reveal">→</div>
+<div class="question reveal"><span>Kategorie?</span><small>+ wie sicher?</small></div></section>
+<!-- === 3: Datensatz === -->
+<section class="slide "><span class="label">Datensatz</span><span class="page">3 / 17</span><h2 class="reveal">Neun Kategorien</h2><div class="grid3 cats"><div class="bin reveal" style="transition-delay:0.00s"><strong>Beratung & Antrag</strong><span>Welcher Tarif passt?</span><code>advice_application</code><u>190</u></div><div class="bin reveal" style="transition-delay:0.05s"><strong>Vertragsservice</strong><span>Ändern, verlängern, Nachweis</span><code>policy_service</code><u>206</u></div><div class="bin reveal" style="transition-delay:0.10s"><strong>Kündigung & Erstattung</strong><span>Vertrag beenden, Geld zurück</span><code>cancellation_refund</code><u>152</u></div><div class="bin reveal" style="transition-delay:0.15s"><strong>Zahlung & Mahnung</strong><span>Beitrag zahlen, Zahlungsproblem</span><code>payment_dunning</code><u>174</u></div><div class="bin reveal" style="transition-delay:0.20s"><strong>Leistungsfall</strong><span>Arztrechnung, Schaden</span><code>claims_benefits</code><u>235</u></div><div class="bin reveal" style="transition-delay:0.25s"><strong>Portal & App</strong><span>Login, technisches Problem</span><code>portal_app</code><u>100</u></div><div class="bin reveal" style="transition-delay:0.30s"><strong>Vertriebspartner</strong><span>Courtage, Kooperation</span><code>partner_broker</code><u>100</u></div><div class="bin reveal" style="transition-delay:0.35s"><strong>Sonstiges</strong><span>Alles Legitime ohne Fach</span><code>other</code><u>112</u></div><div class="bin reveal" style="transition-delay:0.40s"><strong>Spam</strong><span>Werbung, Betrug</span><code>spam</code><u>131</u></div></div><a class="guide reveal" href="https://github.com/leventdusunceli/email-classifier/blob/main/data/email_labeling_guide.md" target="_blank" rel="noopener">Leitfaden mit allen Kategorie-Definitionen ↗</a></section>
+<!-- === 4: Datensatz === -->
+<section class="slide "><span class="label">Datensatz</span><span class="page">4 / 17</span>
+<h2 class="reveal">1.400 E&#8209;Mails, <em>vollständig KI&#8209;generiert</em></h2>
+<div class="flow">
+  <div class="step reveal"><b>Leitfaden</b><span>9 Definitionen + Entscheidungsregeln</span></div><i>→</i>
+  <div class="step reveal"><b>1.400</b><span>E&#8209;Mails generiert,<br>nach Leitfaden gelabelt</span></div><i>→</i>
+  <div class="step reveal"><b>70 % / 30 %</b><span>Training / Test<br>stratifiziert, fester Seed</span></div>
+</div>
+<div class="langs reveal"><div style="flex:750">Deutsch 54 %</div><div style="flex:557">Englisch 40 %</div><div style="flex:93"></div></div>
+<p class="langnote reveal">7 % gemischt, FR, ES, TR, ZH, RU</p>
+<p class="tagtitle reveal">Bewusst eingebaute Schwierigkeiten:</p>
+<div class="tags reveal"><span>Tippfehler</span><span>Nicht-Muttersprache</span><span>Weiterleitungen</span><span>nur Betreff</span>
+<span>195 Grenzfälle</span><span>getarnter Spam</span></div>
+<p class="note reveal">Keine echten Kundendaten. Die E-Mails sind kurz (Median: 20 Wörter).</p></section>
+<!-- === 5: Klassifikatoren === -->
+<section class="slide "><span class="label">Klassifikatoren</span><span class="page">5 / 17</span><h2 class="reveal">Drei Ansätze, vom Einfachen zum Großen</h2><div class="three"><div class="card reveal"><u>1</u><h3>TF-IDF + LogReg</h3><p>Wörter zählen und gewichten</p><span>trainiert</span><em>die Basis</em></div><div class="card reveal"><u>2</u><h3>DistilBERT</h3><p>mehrsprachiger Transformer, nachtrainiert</p><span>trainiert</span><em>versteht Kontext</em></div><div class="card reveal"><u>3</u><h3>Qwen2.5-0.5B</h3><p>kleines Sprachmodell per Prompt</p><span>ohne Training</span><em>braucht keine Daten</em></div></div></section>
+<!-- === 6: Architektur === -->
+<section class="slide "><span class="label">Architektur</span><span class="page">6 / 17</span><h2 class="reveal">Ein Vertrag für alle Modelle</h2><svg class="wires" viewBox="0 0 1920 1080"><path d="M380 420H470"/><path d="M760 420H850"/><path d="M1330 420C1420 420 1420 285 1500 285"/><path d="M1330 420H1500"/><path d="M1330 420C1420 420 1420 575 1500 575"/></svg><div class="box reveal " style="left:100px;top:360px;width:280px"><b>data/</b><span>emails.csv, Leitfaden</span></div><div class="box reveal " style="left:470px;top:360px;width:290px"><b>common.py</b><span>Kategorien + fester Split</span></div><div class="box reveal main" style="left:850px;top:305px;width:480px"><b>classifiers/</b><span>baseline.py<br>bert.py<br>qwen.py</span></div><div class="box reveal " style="left:1500px;top:210px;width:320px"><b>evaluate.py</b><span>→ results/</span></div><div class="box reveal " style="left:1500px;top:360px;width:320px"><b>app.py</b><span>Lokale Demo</span></div><div class="box reveal " style="left:1500px;top:515px;width:320px"><b>export_web.py</b><span>Online-Demo</span></div><p class="signature reveal">predict(text) → (label, confidence)</p></section>
+<!-- === 7: Code · Baseline 1/2 === -->
+<section class="slide codeslide"><span class="label">Code · Baseline 1/2</span><span class="page">7 / 17</span><h2 class="small reveal">Training und Abstimmung <em>classifiers/baseline.py</em></h2><div class="code reveal" style="--fs:28px"><div class="row"><code><i class="k">def</i> fit():</code><span></span></div><div class="row noted"><code>    train, _ = load_split()</code><span>nur Trainingsdaten</span></div><div class="row"><code>    pipeline = make_pipeline(</code><span></span></div><div class="row noted"><code>        TfidfVectorizer(ngram_range=(<i class="n">1</i>, <i class="n">2</i>)),</code><span>Wörter + Wortpaare</span></div><div class="row"><code>        LogisticRegression(max_iter=<i class="n">1000</i>))</code><span></span></div><div class="row"><code>    grid = {<i class="s">&quot;logisticregression__C&quot;</i>: [<i class="n">0</i>.<i class="n">1</i>, <i class="n">1</i>, <i class="n">10</i>, <i class="n">100</i>, <i class="n">1000</i>],</code><span></span></div><div class="row"><code>            <i class="s">&quot;logisticregression__class_weight&quot;</i>: [<i class="k">None</i>, <i class="s">&quot;balanced&quot;</i>]}</code><span></span></div><div class="row noted"><code>    search = GridSearchCV(pipeline, grid, cv=<i class="n">5</i>, scoring=<i class="s">&quot;f1_macro&quot;</i></code><span>5-fache CV, Macro-F1</span></div><div class="row"><code>        ).fit(train.text, train.label)</code><span></span></div><div class="row"><code>    os.makedirs(<i class="s">&quot;models&quot;</i>, exist_ok=<i class="k">True</i>)</code><span></span></div><div class="row"><code>    joblib.dump(search.best_estimator_, PATH)</code><span></span></div><div class="row"><code>    <i class="k">return</i> search</code><span></span></div></div><p class="spec reveal"><b>Ergebnis der Suche:</b> C = 100 · class_weight = balanced · Macro-F1 in der Kreuzvalidierung 0,63 · 23.219 Merkmale</p></section>
+<!-- === 8: Code · Baseline 2/2 === -->
+<section class="slide codeslide"><span class="label">Code · Baseline 2/2</span><span class="page">8 / 17</span><h2 class="small reveal">Vorhersage <em>classifiers/baseline.py</em></h2><div class="code reveal" style="--fs:28px"><div class="row"><code><i class="d">@functools.cache</i></code><span></span></div><div class="row"><code><i class="k">def</i> _model():</code><span></span></div><div class="row"><code>    <i class="k">return</i> joblib.load(PATH)</code><span></span></div><div class="row"><code> </code><span></span></div><div class="row"><code><i class="k">def</i> predict(text):</code><span></span></div><div class="row noted"><code>    p = _model().predict_proba([text])[<i class="n">0</i>]</code><span>9 Wahrscheinlichkeiten</span></div><div class="row noted"><code>    <i class="k">return</i> _model().classes_[p.argmax()], p.max()</code><span>Klasse + Konfidenz</span></div></div><div class="pipe reveal"><b>Text</b><i>→</i><b>TF-IDF-Vektor</b><i>→</i><b>9 Wahrscheinlichkeiten</b><i>→</i><b class="on">(Klasse, Konfidenz)</b></div></section>
+<!-- === 9: Code · DistilBERT 1/2 === -->
+<section class="slide codeslide"><span class="label">Code · DistilBERT 1/2</span><span class="page">9 / 17</span><h2 class="small reveal">Fine-Tuning <em>classifiers/bert.py</em></h2><div class="code reveal" style="--fs:22px"><div class="row"><code><i class="k">def</i> fit(epochs=<i class="n">4</i>, batch=<i class="n">16</i>, lr=<i class="n">5e-5</i>):</code><span></span></div><div class="row"><code>    torch.manual_seed(<i class="n">0</i>)</code><span></span></div><div class="row"><code>    train, _ = load_split()</code><span></span></div><div class="row"><code>    labels = sorted(train.label.unique())</code><span></span></div><div class="row"><code>    tok = AutoTokenizer.from_pretrained(NAME)</code><span></span></div><div class="row noted"><code>    model = AutoModelForSequenceClassification.from_pretrained(</code><span>neuer Classification Head: 9 Klassen</span></div><div class="row"><code>        NAME, num_labels=len(labels), id2label=dict(enumerate(labels)),</code><span></span></div><div class="row"><code>        label2id={lab: i <i class="k">for</i> i, lab <i class="k">in</i> enumerate(labels)})</code><span></span></div><div class="row noted"><code>    opt = torch.optim.AdamW(model.parameters(), lr=lr)</code><span>alle Layer trainierbar (kein Freezing)</span></div><div class="row"><code>    texts = train.text.tolist()</code><span></span></div><div class="row"><code>    y = torch.tensor(train.label.map(model.config.label2id).to_numpy())</code><span></span></div><div class="row"><code>    model.train()</code><span></span></div><div class="row"><code>    <i class="k">for</i> epoch <i class="k">in</i> range(epochs):</code><span></span></div><div class="row"><code>        order = torch.randperm(len(texts))</code><span></span></div><div class="row"><code>        <i class="k">for</i> i <i class="k">in</i> range(<i class="n">0</i>, len(texts), batch):</code><span></span></div><div class="row"><code>            idx = order[i : i + batch]</code><span></span></div><div class="row noted"><code>            x = tok([texts[j] <i class="k">for</i> j <i class="k">in</i> idx], truncation=<i class="k">True</i>, max_length=<i class="n">128</i>,</code><span>max. 128 Tokens</span></div><div class="row"><code>                    padding=<i class="k">True</i>, return_tensors=<i class="s">&quot;pt&quot;</i>)</code><span></span></div><div class="row"><code>            loss = model(**x, labels=y[idx]).loss</code><span></span></div><div class="row"><code>            loss.backward()</code><span></span></div><div class="row"><code>            opt.step()</code><span></span></div><div class="row"><code>            opt.zero_grad()</code><span></span></div><div class="row"><code>    model.save_pretrained(PATH)</code><span></span></div><div class="row"><code>    tok.save_pretrained(PATH)</code><span></span></div></div></section>
+<!-- === 10: Code · DistilBERT 2/2 === -->
+<section class="slide codeslide"><span class="label">Code · DistilBERT 2/2</span><span class="page">10 / 17</span><h2 class="small reveal">Vorhersage <em>classifiers/bert.py</em></h2><div class="code reveal" style="--fs:21px"><div class="row"><code><i class="d">@functools.cache</i></code><span></span></div><div class="row"><code><i class="k">def</i> _load():</code><span></span></div><div class="row"><code>    tok = AutoTokenizer.from_pretrained(PATH)</code><span></span></div><div class="row"><code>    <i class="k">return</i> tok, AutoModelForSequenceClassification.from_pretrained(PATH).eval()</code><span></span></div><div class="row"><code> </code><span></span></div><div class="row"><code><i class="k">def</i> predict(text):</code><span></span></div><div class="row"><code>    tok, model = _load()</code><span></span></div><div class="row"><code>    <i class="k">with</i> torch.no_grad():</code><span></span></div><div class="row noted"><code>        logits = model(**tok(text, truncation=<i class="k">True</i>, max_length=<i class="n">128</i>, return_tensors=<i class="s">&quot;pt&quot;</i>)).logits</code><span>max. 128 Tokens</span></div><div class="row noted"><code>    p = logits.softmax(-<i class="n">1</i>)[<i class="n">0</i>]</code><span>Konfidenz</span></div><div class="row"><code>    i = p.argmax().item()</code><span></span></div><div class="row"><code>    <i class="k">return</i> model.config.id2label[i], p[i].item()</code><span></span></div></div><div class="pipe reveal"><b>Text</b><i>→</i><b>Tokens (≤ 128)</b><i>→</i><b>DistilBERT</b><i>→</i><b class="on">(Klasse, Konfidenz)</b></div></section>
+<!-- === 11: Code · Qwen 1/2 === -->
+<section class="slide codeslide"><span class="label">Code · Qwen 1/2</span><span class="page">11 / 17</span><h2 class="small reveal">Modell und Prompt-Bausteine <em>classifiers/qwen.py</em></h2><div class="code reveal" style="--fs:22px"><div class="row"><code>NAME = <i class="s">&quot;Qwen/Qwen2.5-0.5B-Instruct&quot;</i></code><span></span></div><div class="row"><code>LABELS = list(CATEGORIES)</code><span></span></div><div class="row"><code>LETTERS = list(<i class="s">&quot;ABCDEFGHI&quot;</i>)</code><span></span></div><div class="row"><code>SYSTEM = (<i class="s">&quot;You sort incoming emails of an insurer for people living or &quot;</i></code><span></span></div><div class="row"><code>          <i class="s">&quot;travelling abroad. Reply with the category only.&quot;</i>)</code><span></span></div><div class="row noted"><code>WORDS = [<i class="s">&quot;advice&quot;</i>, <i class="s">&quot;change&quot;</i>, <i class="s">&quot;cancel&quot;</i>, <i class="s">&quot;payment&quot;</i>, <i class="s">&quot;claim&quot;</i>,</code><span>Antwortwörter</span></div><div class="row"><code>         <i class="s">&quot;login&quot;</i>, <i class="s">&quot;partner&quot;</i>, <i class="s">&quot;other&quot;</i>, <i class="s">&quot;spam&quot;</i>]</code><span></span></div><div class="row noted"><code>SHOTS = [<i class="s">&quot;Which plan would suit my aunt who visits for two months?&quot;</i>,</code><span>1 Beispiel je Klasse</span></div><div class="row"><code>         <i class="s">&quot;Please send me proof that I am insured.&quot;</i>,</code><span></span></div><div class="row"><code>         <i class="s">&quot;I am moving home, end my contract and return the unused premium.&quot;</i>,</code><span></span></div><div class="row"><code>         <i class="s">&quot;I received a reminder although I already paid.&quot;</i>,</code><span></span></div><div class="row"><code>         <i class="s">&quot;Attached is the bill from my doctor, please reimburse it.&quot;</i>,</code><span></span></div><div class="row"><code>         <i class="s">&quot;The app does not accept my password.&quot;</i>,</code><span></span></div><div class="row"><code>         <i class="s">&quot;Our agency is still waiting for last month&#x27;s commission.&quot;</i>,</code><span></span></div><div class="row"><code>         <i class="s">&quot;I am out of the office until Monday.&quot;</i>,</code><span></span></div><div class="row"><code>         <i class="s">&quot;Congratulations, you won a phone! Click here.&quot;</i>]</code><span></span></div><div class="row"><code>STYLES = {<i class="s">&quot;letters&quot;</i>: (LETTERS, <i class="k">False</i>), <i class="s">&quot;letters+examples&quot;</i>: (LETTERS, <i class="k">True</i>),</code><span></span></div><div class="row"><code>          <i class="s">&quot;words&quot;</i>: (WORDS, <i class="k">False</i>), <i class="s">&quot;words+examples&quot;</i>: (WORDS, <i class="k">True</i>)}</code><span></span></div><div class="row noted"><code>BEST = <i class="s">&quot;words+examples&quot;</i></code><span>beste Variante</span></div><div class="row"><code> </code><span></span></div><div class="row"><code><i class="d">@functools.cache</i></code><span></span></div><div class="row"><code><i class="k">def</i> _load():</code><span></span></div><div class="row"><code>    tok = AutoTokenizer.from_pretrained(NAME)</code><span></span></div><div class="row"><code>    <i class="k">return</i> tok, AutoModelForCausalLM.from_pretrained(NAME).eval()</code><span></span></div></div><p class="spec reveal"><b>Macro-F1 je Prompt-Variante (Trainings-Stichprobe):</b> Buchstaben 0,10 · + Beispiele 0,16 · Wörter 0,27 · <b>Wörter + Beispiele 0,37</b></p></section>
+<!-- === 12: Code · Qwen 2/2 === -->
+<section class="slide codeslide"><span class="label">Code · Qwen 2/2</span><span class="page">12 / 17</span><h2 class="small reveal">Vorhersage ohne Textgenerierung <em>classifiers/qwen.py</em></h2><div class="code reveal" style="--fs:25px"><div class="row"><code><i class="k">def</i> predict(text, style=BEST):</code><span></span></div><div class="row"><code>    tok, model = _load()</code><span></span></div><div class="row"><code>    answers, with_examples = STYLES[style]</code><span></span></div><div class="row"><code>    menu = <i class="s">&quot;\n&quot;</i>.join(<i class="s">f&quot;{answer}: {CATEGORIES[label]}&quot;</i></code><span></span></div><div class="row"><code>                     <i class="k">for</i> answer, label <i class="k">in</i> zip(answers, LABELS))</code><span></span></div><div class="row"><code>    chat = [{<i class="s">&quot;role&quot;</i>: <i class="s">&quot;system&quot;</i>, <i class="s">&quot;content&quot;</i>: <i class="s">f&quot;{SYSTEM}\nCategories:\n{menu}&quot;</i>}]</code><span></span></div><div class="row"><code>    <i class="k">if</i> with_examples:</code><span></span></div><div class="row"><code>        <i class="k">for</i> example, answer <i class="k">in</i> zip(SHOTS, answers):</code><span></span></div><div class="row noted"><code>            chat += [{<i class="s">&quot;role&quot;</i>: <i class="s">&quot;user&quot;</i>, <i class="s">&quot;content&quot;</i>: example},</code><span>Few-Shot</span></div><div class="row"><code>                     {<i class="s">&quot;role&quot;</i>: <i class="s">&quot;assistant&quot;</i>, <i class="s">&quot;content&quot;</i>: answer}]</code><span></span></div><div class="row"><code>    chat.append({<i class="s">&quot;role&quot;</i>: <i class="s">&quot;user&quot;</i>, <i class="s">&quot;content&quot;</i>: text[:<i class="n">1500</i>]})</code><span></span></div><div class="row noted"><code>    ids = [tok.encode(answer, add_special_tokens=<i class="k">False</i>)[<i class="n">0</i>] <i class="k">for</i> answer <i class="k">in</i> answers]</code><span>1. Token je Antwort</span></div><div class="row"><code>    <i class="k">assert</i> len(set(ids)) == len(ids)</code><span></span></div><div class="row"><code>    x = tok.apply_chat_template(chat, add_generation_prompt=<i class="k">True</i>,</code><span></span></div><div class="row"><code>                                return_tensors=<i class="s">&quot;pt&quot;</i>, return_dict=<i class="k">True</i>)</code><span></span></div><div class="row"><code>    <i class="k">with</i> torch.no_grad():</code><span></span></div><div class="row noted"><code>        p = model(**x, logits_to_keep=<i class="n">1</i>).logits[<i class="n">0</i>, -<i class="n">1</i>, ids].softmax(-<i class="n">1</i>)</code><span>nur 9 Scores</span></div><div class="row"><code>    i = p.argmax().item()</code><span></span></div><div class="row"><code>    <i class="k">return</i> LABELS[i], p[i].item()</code><span></span></div></div></section>
+<!-- === 13: Ergebnisse === -->
+<section class="slide "><span class="label">Ergebnisse</span><span class="page">13 / 17</span><h2 class="reveal">Trefferquote auf 420 Test-E-Mails</h2><div class="bars"><div class="bar reveal"><b>TF-IDF + LogReg</b><div class="track"><div class="fill" style="width:720px"></div><i style="left:671px;width:101px"></i><strong style="left:796px">65,5 %</strong></div><span>Macro-F1 0,62<br>0,001 s pro Mail</span></div><div class="bar reveal"><b>DistilBERT</b><div class="track"><div class="fill best" style="width:776px"></div><i style="left:726px;width:99px"></i><strong style="left:849px">70,5 %</strong></div><span>Macro-F1 0,70<br>0,06 s pro Mail</span></div><div class="bar reveal"><b>Qwen2.5-0.5B</b><div class="track"><div class="fill" style="width:451px"></div><i style="left:398px;width:102px"></i><strong style="left:524px">41,0 %</strong></div><span>Macro-F1 0,36<br>2,1 s pro Mail</span></div></div><p class="note reveal">Weiße Linie: 95-%-Intervall (Bootstrap). Zufall läge bei rund 11 %.</p></section>
+<!-- === 14: Ergebnisse === -->
+<section class="slide "><span class="label">Ergebnisse</span><span class="page">14 / 17</span><h2 class="reveal">Recall je Kategorie (in %)</h2><div class="heat"><div class="hrow head"><b><small>Test-Mails</small></b><span>TF-IDF + LogReg</span><span>DistilBERT</span><span>Qwen 0.5B</span></div><div class="hrow reveal"><b>Beratung & Antrag<small>57</small></b><span style="background:rgba(255,176,46,0.70);color:#0e1b1f">79</span><span style="background:rgba(255,176,46,0.36);color:#eef3ee">51</span><span style="background:rgba(255,176,46,0.87);color:#0e1b1f">91</span></div><div class="hrow reveal"><b>Vertragsservice<small>62</small></b><span style="background:rgba(255,176,46,0.62);color:#0e1b1f">73</span><span style="background:rgba(255,176,46,0.57);color:#0e1b1f">69</span><span style="background:rgba(255,176,46,0.42);color:#eef3ee">56</span></div><div class="hrow reveal"><b>Kündigung & Erstattung<small>46</small></b><span style="background:rgba(255,176,46,0.50);color:#0e1b1f">63</span><span style="background:rgba(255,176,46,0.64);color:#0e1b1f">74</span><span style="background:rgba(255,176,46,0.37);color:#eef3ee">52</span></div><div class="hrow reveal"><b>Zahlung & Mahnung<small>52</small></b><span style="background:rgba(255,176,46,0.46);color:#0e1b1f">60</span><span style="background:rgba(255,176,46,0.73);color:#0e1b1f">81</span><span style="background:rgba(255,176,46,0.31);color:#eef3ee">46</span></div><div class="hrow reveal"><b>Leistungsfall<small>70</small></b><span style="background:rgba(255,176,46,0.70);color:#0e1b1f">79</span><span style="background:rgba(255,176,46,0.68);color:#0e1b1f">77</span><span style="background:rgba(255,176,46,0.13);color:#eef3ee">26</span></div><div class="hrow reveal"><b>Portal & App<small>30</small></b><span style="background:rgba(255,176,46,0.39);color:#eef3ee">53</span><span style="background:rgba(255,176,46,0.72);color:#0e1b1f">80</span><span style="background:rgba(255,176,46,0.14);color:#eef3ee">27</span></div><div class="hrow reveal"><b>Vertriebspartner<small>30</small></b><span style="background:rgba(255,176,46,0.32);color:#eef3ee">47</span><span style="background:rgba(255,176,46,0.32);color:#eef3ee">47</span><span style="background:rgba(255,176,46,0.14);color:#eef3ee">27</span></div><div class="hrow reveal"><b>Sonstiges<small>34</small></b><span style="background:rgba(255,176,46,0.13);color:#eef3ee">26</span><span style="background:rgba(255,176,46,0.42);color:#eef3ee">56</span><span style="background:rgba(255,176,46,0.01);color:#eef3ee">6</span></div><div class="hrow reveal"><b>Spam<small>39</small></b><span style="background:rgba(255,176,46,0.70);color:#0e1b1f">79</span><span style="background:rgba(255,176,46,0.93);color:#0e1b1f">95</span><span style="background:rgba(255,176,46,0.01);color:#eef3ee">3</span></div></div><div class="side"><p class="reveal"><b>Recall</b> = Anteil der E-Mails einer Kategorie, die erkannt werden</p><p class="reveal">DistilBERT stark bei <b>Spam</b>, <b>Zahlung</b>, <b>Portal</b></p><p class="reveal">Schwierig für alle: <b>Partner</b> und <b>Sonstiges</b></p></div></section>
+<!-- === 15: Einordnung === -->
+<section class="slide "><span class="label">Einordnung</span><span class="page">15 / 17</span><h2 class="reveal">Was die Zahlen sagen</h2><div class="tiles"><div class="tile reveal"><strong>+5 Pkt.</strong><b>DistilBERT vor TF-IDF</b><p>Intervall −0,2 bis +10: noch kein klarer Sieg</p></div><div class="tile reveal"><strong>99 % → 70,5 %</strong><b>DistilBERT: Training vs. Test</b><p>Richtig erkannt: bekannte vs. neue E-Mails. Das Modell ist überangepasst.</p></div><div class="tile reveal"><strong>28 %</strong><b>Qwen sagt zu oft „Beratung“</b><p>184-mal „Beratung“ bei 420 Test-Mails, nur 52-mal richtig</p></div><div class="tile reveal"><strong>55 % vs. 21 %</strong><b>DistilBERT vs. TF-IDF</b><p>Richtig erkannt bei E-Mails in anderen oder gemischten Sprachen (38 Test-Mails)</p></div></div><p class="verdict reveal">Mein Fazit: TF-IDF ist eine starke, fast kostenlose Basis. DistilBERT lohnt sich mit besseren Daten. Qwen mit 0,5B ist für diese Aufgabe zu klein.</p></section>
+<!-- === 16: Ausblick === -->
+<section class="slide "><span class="label">Ausblick</span><span class="page">16 / 17</span><h2 class="reveal">Nächste Schritte</h2><ol class="steps"><li class="reveal"><u>1</u><b>Echte Daten</b><span>anonymisiert, DSGVO-konform, von zweiter Person gegengelabelt</span></li><li class="reveal"><u>2</u><b>Mehr Vielfalt</b><span>längere E-Mails, mehr Sprachen, mehr schwierige Fälle</span></li><li class="reveal"><u>3</u><b>Routing mit Sicherheitsnetz</b><span>nur bei Einigkeit beider Modelle: 61 % der Mails, davon 88,7 % richtig</span></li><li class="reveal"><u>4</u><b>Größeres Sprachmodell</b><span>Prompting mit GPU erneut testen</span></li></ol></section>
+<!-- === 17: Demo === -->
+<section class="slide "><span class="label">Demo</span><span class="page">17 / 17</span><h1 class="reveal demo">Live-Demo</h1><a class="url reveal" href="https://leventdusunceli.github.io/email-classifier/" target="_blank" rel="noopener">leventdusunceli.github.io/email-classifier ↗</a><p class="lead reveal">Alle drei Modelle laufen direkt im Browser. Kein Text verlässt den Rechner.</p><a class="repo reveal" href="https://github.com/leventdusunceli/email-classifier" target="_blank" rel="noopener">Code: github.com/leventdusunceli/email-classifier</a><p class="thanks reveal">Vielen Dank. <em>Fragen?</em></p></section>
+</main></div>
+<div class="progress"></div>
+<script>
+const stage = document.getElementById('deckStage'), slides = [...document.querySelectorAll('.slide')],
+  bar = document.querySelector('.progress');
+let current = 0, editing = false, wheelAt = 0, touchX = null;
+// ?unten: notes under the slide, for browsers that block the second window.
+document.querySelector('.panel')?.remove();
+let panel = null;
+if (location.search.includes('unten') && document.querySelector('template')) {
+  panel = document.body.appendChild(document.createElement('div'));
+  panel.className = 'panel';
+}
+function scale() {
+  const h = innerHeight - (panel ? panel.offsetHeight : 0);
+  const f = Math.min(innerWidth / 1920, h / 1080);
+  stage.style.transform = `translate(${(innerWidth - 1920 * f) / 2}px, ${(h - 1080 * f) / 2}px) scale(${f})`;
+}
+// N: notes in a second window (only in the file that has <template> notes).
+let win = null;
+function notes() {
+  const target = panel || (win && !win.closed && win.document.body);
+  if (!target) return;
+  const s = slides[current], next = slides[current + 1];
+  target.innerHTML = `<header>${current + 1} / ${slides.length} · ${s.querySelector('.label').textContent}</header>`
+    + s.querySelector('template').innerHTML
+    + `<footer>Weiter: ${next ? next.querySelector('h1,h2').textContent : 'Ende'}</footer>`;
+}
+function openNotes() {
+  if (!document.querySelector('template')) return;
+  win = window.open('', 'notizen', 'width=760,height=900');
+  if (!win) return alert('Bitte Pop-ups für diese Seite erlauben und erneut N drücken.');
+  win.document.title = 'Notizen';
+  win.document.head.innerHTML = '<meta charset="utf-8"><title>Notizen</title><style>body{margin:32px;background:#fff;color:#111;font:28px/1.5 system-ui}'
+    + 'header,footer{font-size:18px;color:#666}b{display:block;font-size:22px;color:#b35c00;margin:16px 0}aside{font-size:20px;border-left:4px solid #b35c00;padding-left:14px;margin:24px 0}</style>';
+  win.document.addEventListener('keydown', onKey);
+  notes();
+}
+function show(i) {
+  current = Math.max(0, Math.min(i, slides.length - 1));
+  slides.forEach((s, j) => { s.classList.toggle('active', j === current); s.classList.toggle('visible', j === current); });
+  bar.style.width = `${(current + 1) / slides.length * 100}%`;
+  history.replaceState(null, '', `#${current + 1}`);
+  notes();
+}
+function onKey(e) {
+  if ((e.metaKey || e.ctrlKey) && e.key === 's') { e.preventDefault(); return save(); }
+  if (e.target.isContentEditable) { if (e.key === 'Escape') e.target.blur(); return; }
+  if (['ArrowRight', 'ArrowDown', 'PageDown', ' '].includes(e.key)) { e.preventDefault(); show(current + 1); }
+  else if (['ArrowLeft', 'ArrowUp', 'PageUp'].includes(e.key)) { e.preventDefault(); show(current - 1); }
+  else if (e.key === 'Home') show(0);
+  else if (e.key === 'End') show(slides.length - 1);
+  else if (e.key.toLowerCase() === 'e') toggleEdit();
+  else if (e.key.toLowerCase() === 'n') openNotes();
+}
+addEventListener('keydown', onKey);
+addEventListener('wheel', (e) => { if (!panel?.contains(e.target) && Date.now() - wheelAt > 600 && Math.abs(e.deltaY) > 20) { wheelAt = Date.now(); show(current + Math.sign(e.deltaY)); } });
+addEventListener('touchstart', (e) => { touchX = e.touches[0].clientX; });
+addEventListener('touchend', (e) => { const d = e.changedTouches[0].clientX - touchX; if (Math.abs(d) > 50) show(current - Math.sign(d)); });
+// E: text editable; Cmd/Ctrl+S: download the edited file.
+function toggleEdit() {
+  editing = !editing;
+  document.body.classList.toggle('editing', editing);
+  stage.querySelectorAll('h1,h2,h3,p,li b,li span,.mail,.tile b,.row span').forEach((el) => editing ? el.setAttribute('contenteditable', '') : el.removeAttribute('contenteditable'));
+}
+function save() {
+  if (editing) toggleEdit();
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob(['<!DOCTYPE html>\n' + document.documentElement.outerHTML], { type: 'text/html' }));
+  a.download = location.pathname.split('/').pop();
+  a.click();
+}
+addEventListener('resize', scale);
+scale();
+show((parseInt(location.hash.slice(1)) || 1) - 1);
+</script>
+</body>
+</html>

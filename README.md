@@ -4,6 +4,8 @@ Sorts incoming insurance emails (German, English, a few other languages) into ni
 
 **[Try it in your browser](https://leventdusunceli.github.io/email-classifier/)** (all three classifiers; your text never leaves your machine).
 
+**[Project presentation](https://leventdusunceli.github.io/email-classifier/slides.html)** (slides in German; use the arrow keys or swipe).
+
 | classifier | what it is | accuracy | macro-F1 | sec/email |
 | --- | --- | --- | --- | --- |
 | `classifiers/baseline.py` | TF-IDF + logistic regression, tuned with cross-validation (scikit-learn) | 0.655 | 0.624 | 0.001 |
